@@ -1,0 +1,97 @@
+date,text,url
+2023-02-01 14:40:19,"next issue.
+babel (essentially) transpiles
+export default class Complex { … }
+to
+window.Complex = { __esModule: true, default: function () { … } };
+
+that means in a browser the user must write
+new Complex.default(3, 4);
+instead of
+new Complex(3, 4);
+this is ofc unacceptable.",https://x.com/yuuki26/status/1620658282988965888
+2023-02-01 14:47:45,"it appears babel-plugin-add-module-exports, another plugin with only 732 stars on github, can solve this problem, but i don't want to choose such a niche way ofc.
+https://stackoverflow.com/q/33505992",https://x.com/yuuki26/status/1620660154105724929
+2023-02-01 15:00:32,"nor can babel or ts playgrounds transpile
+export default class C { meth() { … } }
+to
+window.C = function () { … }; C.prototype.meth = function () { … };
+this means there's no online tool to convert es6 modules to es5.",https://x.com/yuuki26/status/1620663369815691264
+2023-02-03 03:54:22,"mastodon twitter crossposter has shut down.
+this means i can no longer post to my mastodon.
+
+i'm atelophobic and tempted to delete old tweets, so i was using mastodon as a write-once backup by linking twitter to mastodon and discarding my mastodon password.",https://x.com/yuuki26/status/1621220497869672455
+2023-02-03 04:04:04,"that way i can post to mastodon via twitter but can't delete a post once made.
+my twitter can be gone but mastodon will remain forever (as long as the server is alive).",https://x.com/yuuki26/status/1621222942402297857
+2023-02-03 04:16:22,"okay it seems to be tooting fine.
+luckily i hadn't yet discarded my mastodon password.
+i switched to http://moa.party.
+but soon i'll discard that password.
+if moa shuts down, i really lose control of my mastodon.",https://x.com/yuuki26/status/1621226034355138570
+2023-02-18 10:51:54,"i posted my first blog post.
+i played shogi with ChatGPT.
+i started blogging on Wikiversity. i use Blogger as a write-once backup.
+https://en.wikiversity.org/wiki/User:Yuuki_Konno_(mathematician)/Blog/ChatGPT_versus_Yuuki_Konno
+https://ykonno.blogspot.com/2023/02/chatgpt-versus-yuuki-konno.html?m=0",https://x.com/yuuki26/status/1626761393264549888
+2023-02-18 11:16:06,"i found Wikiversity allows blogging on user pages.
+this means Wikiversity serves as your ""home base.""
+it redefines the university for the internet age.
+we no longer need UoPeople.
+i immediately became a professor of mathematics at Wikiversity.
+https://en.wikiversity.org/wiki/Help:Blog",https://x.com/yuuki26/status/1626767481955319809
+2023-02-18 11:27:17,i'm not yet a distinguished professor as i've no significant achievements. i'm thinking of learning division first.,https://x.com/yuuki26/status/1626770297830645762
+2023-02-24 09:41:38,"i've registered with twilog. now you may search my tweets easier
+https://twilog.org/yuukikonnobot",https://x.com/yuuki26/status/1628918037780000768
+2023-02-24 12:58:14,"i registered with whotwi and you can now see my twitter analytics.
+https://en.whotwi.com/yuukikonnobot
+
+i refollowed ppl i connected with via #langtwt i could remember and followed some new ones.
+i've had difficulty finding high iq ppl on tt. https://twitter.com/yuukikonnobot/status/1607964639878582272",https://x.com/yuuki26/status/1628967514662404097
+2023-02-24 13:04:47,it can also be said that people who learn a foreign language have a higher than average intelligence.,https://x.com/yuuki26/status/1628969163258757120
+2023-02-24 13:48:53,"speaking of langtwt, i've always wondered why words like youtuber, tiktoker, or javascripter are used more in jpn than in eng.
+despite the fact that some examples such as googler are only used in eng.",https://x.com/yuuki26/status/1628980257436098562
+2023-02-24 14:04:24,"one fact is that jpn has an engrish usage of adding -er to anything to make it ""a person who uses it.""
+e.g.) mayoler (マヨラー, mayorā) means a person who loves mayonnaise.",https://x.com/yuuki26/status/1628984165554323456
+2023-02-24 14:19:04,"i think the concept of a fandom name exists in eng, but doesn't it fit for englishers to use a single word to describe it?
+javascripter, pythonista, lisper, etc. are all more often used in jpn.
+there's The Little LISPer tho.",https://x.com/yuuki26/status/1628987855946260480
+2023-02-24 16:35:07,https://twitter.com/yuuki26/status/1629022095329095680/photo/1,https://x.com/yuuki26/status/1629022095329095680
+2023-02-24 17:56:41,"i spoke eng for the first time in my life.
+here's the transcript.
+i read aloud the katakana text with jpn pronunciation.
+i generated this by having google translate speak the eng text and listening to it by ear. https://twitter.com/yuuki26/status/1629042618436050944/photo/1",https://x.com/yuuki26/status/1629042618436050944
+2023-02-24 18:21:38,"for those wondering, John Mung refers to Nakahama Manjiro, who advocated such a katakana pronunciation of eng for the jpn.
+he pronounced ""english"" as enkeresu (エンケレス), but i stopped at ingueshu (イングェシュ).",https://x.com/yuuki26/status/1629048901184684032
+2023-02-24 18:33:39,"for those wondering, the last line is one of the example sentences of macos text-to-speech. there's also one that says ""most people recognize me by my voice.""",https://x.com/yuuki26/status/1629051921767227394
+2023-02-24 18:43:24,"not sure englishers can get me but i'm content with it.
+i refuse to learn eng pronunciation.
+soon i'll be an eng youtuber by this method.",https://x.com/yuuki26/status/1629054376806342658
+2023-02-24 18:51:05,*enkerese (エンケレセ),https://x.com/yuuki26/status/1629056310552715264
+2023-02-25 09:39:16,"i found i can convert a ts library to work in the browser by using a tool called webpack, a module bundler.
+create webpack.config.ts (left) and tsconfig.json (right) like the attached images, then
+% npm i -D webpack webpack-cli ts-loader ts-node
+% npx webpack https://twitter.com/yuuki26/status/1629279827592351745/photo/1",https://x.com/yuuki26/status/1629279827592351745
+2023-02-25 09:43:02,"this will transpile src/Complex.ts to dist/Complex.js.
+done by webpack alone.
+from the user's (i.e., library author's) point of view, webpack ""is"" the transpiler.",https://x.com/yuuki26/status/1629280776331329536
+2023-02-25 09:47:00,"ts-node is needed to write webpack.config in ts.
+ts-loader is necessary to handle ts.",https://x.com/yuuki26/status/1629281774173032448
+2023-02-25 09:58:25,"rollup is easier with almost zero config.
+according to stateofjs, vite and esbuild are of more interest today.
+https://2022.stateofjs.com/en-US/libraries/build-tools/#build_tools_experience_ranking
+but i have to support es3 so i'll stick with webpack.",https://x.com/yuuki26/status/1629284646499553280
+2023-02-25 22:05:14,"Hoenn Tour Day 1
+got nothing.
+no hundo.
+got 330 kyogre primal energy and 160 groudon.
+we lost to a snow boosted blizzard kyogre with 7 ppl.
+even i, the Dark Lord, needed 5 of myself to defeat it.",https://x.com/yuuki26/status/1629467557177753602
+2023-02-25 22:18:53,"as some of you know, i'm the dark lord in pokemon go and have tamed many dark pokemon. https://twitter.com/yuuki26/status/1629470994825097216/photo/1",https://x.com/yuuki26/status/1629470994825097216
+2023-02-25 22:29:28,sad to see there were no legacy moves such as learning outrage* when evolving to salamence.,https://x.com/yuuki26/status/1629473656115167232
+2023-02-26 21:02:28,"day 2
+got +330 kyogre and +60 groudon energy.
+so now 660 and 220.
+
+got my 53rd elite collector medal and broke the f2p world record. https://twitter.com/yuuki26/status/1629814151030927361/photo/1",https://x.com/yuuki26/status/1629814151030927361
+2023-02-26 21:13:03,i'm the only trainer in the world with this record bc no one else in the world plays pokemon go so seriously without paying.,https://x.com/yuuki26/status/1629816814468497411
+2023-02-28 23:38:00,@Imniceifuare Thanks. I actually just found myself continuing to do it and not being able to stop.,https://x.com/yuuki26/status/1630578068325806080

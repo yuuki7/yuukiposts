@@ -1,0 +1,21 @@
+date,text,url
+2022-07-05 20:04:55,"Five months later, today I released a Blogger theme.
+https://github.com/plain-text-blogger-theme/plain-text-blogger-theme https://twitter.com/yuukikonnobot/status/1494571029481820161",https://x.com/yuuki26/status/1544276129787236353
+2022-07-05 20:12:39,"I was looking for a blog that was in plain text and that once posted, the post could not be edited or deleted. l had lost sight of that 5 months ago.",https://x.com/yuuki26/status/1544278077596770305
+2022-07-05 20:15:12,I need such blog software because I suffer from atelophobia and am tempted to delete old posts.,https://x.com/yuuki26/status/1544278719031693314
+2022-07-05 20:18:17,"In a blog where HTML code is available, I am so involved in decorating (e.g. displaying formulas nicely) that I cannot concentrate on writing the body of the article. Therefore, it needs to be plain text.",https://x.com/yuuki26/status/1544279495833636865
+2022-07-05 20:20:02,"GitHub Pages + Jekyll cannot achieve ""once posted, cannot be deleted"".",https://x.com/yuuki26/status/1544279936684290048
+2022-07-05 20:23:06,"I first created a WordPress theme that would do that, but there was no ""once you sign up you can't cancel (i.e. it will keep running after your death)"" ad-free hosting.",https://x.com/yuuki26/status/1544280706817306624
+2022-07-05 20:27:23,"Then I came up with a hack to use Blogger's post by email feature.
+If you discard your Google password and post via a secret email address, you can achieve such a blog.",https://x.com/yuuki26/status/1544281782756843520
+2022-07-05 20:28:21,Blogger is ad-free and does not appear to have any plans to delete old blogs.,https://x.com/yuuki26/status/1544282027830026240
+2022-07-05 20:35:08,"This is my Blogger with the plain text theme applied.
+It uses JavaScript to display posts, but it can be displayed without it (however, whitespace will be collapsed).
+It is written in JavaScript 1.0, so it works on very old browsers.
+https://yuukikonnobot.blogspot.com/",https://x.com/yuuki26/status/1544283734714683392
+2022-07-05 20:43:03,"One drawback of Blogger is that you can't use your own domain; you can't run your blogspot domain and your own domain separately, so you need to use your blogspot domain to keep your blog running after your death.",https://x.com/yuuki26/status/1544285729425018880
+2022-07-05 20:44:20,"I have a redirect set up with CloudFlare on my domain for now.
+https://yuukikonno.com/",https://x.com/yuuki26/status/1544286051656556544
+2022-07-05 21:03:01,"Since then I have gotten hundos including two Hydreigon, a Purified Beedrill, and to my surprise, a Shadow Ball Mewtwo. It's my first Legendary hundo. https://twitter.com/yuuki26/status/1544290754134425600/photo/1",https://x.com/yuuki26/status/1544290754134425600
+2022-07-05 21:06:28,"As for Shadow, I got two identical 15/14/15 Ralts, my first high IV Machop, and a 98% Starly. https://twitter.com/yuuki26/status/1544291618312028160/photo/1",https://x.com/yuuki26/status/1544291618312028160
+2022-07-05 21:11:11,At the next event I will evolve two Charmander and get my first hundo Charizard. I am very happy because Mega Charizard Y is a very strong Pokémon.,https://x.com/yuuki26/status/1544292805329055746

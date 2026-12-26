@@ -1,0 +1,11 @@
+date,text,url
+2022-03-09 15:17:58,"One weakness of a blog based on Jekyll + GitHub Pages is that there is no way to automatically set the publication date.
+
+WordPress and Blogger automatically set the date by simply posting a blog post. There is no way to accomplish this.",https://x.com/yuuki26/status/1501442149925404675
+2022-03-09 15:20:20,"If the publication date is not set, the posts cannot be listed by date on the blog's home page.",https://x.com/yuuki26/status/1501442744245702656
+2022-03-09 15:21:51,Manually setting the publication date is tedious.,https://x.com/yuuki26/status/1501443124832653313
+2022-03-09 15:23:27,One solution would be to register a script in Git's post-commit hook that would retrieve the creation date of the post file and store it somewhere.,https://x.com/yuuki26/status/1501443529243250689
+2022-03-09 15:26:15,"However, this method requires the installation of a scripting language and manipulation of the Terminal.
+Naturally, the date cannot be obtained if the post file is created in the GitHub web interface.",https://x.com/yuuki26/status/1501444233105973250
+2022-03-09 15:29:57,"There is a way to get the publication date using the GitHub API on the client side using JavaScript, assuming that the first commit date of the post file is considered the publication date.
+However, this seems slow and I would not adopt it.",https://x.com/yuuki26/status/1501445164640141312

@@ -1,0 +1,175 @@
+date,text,url
+2026-10-01 11:17:48,"yesterday was computer science, today is physics.",https://x.com/yuuki26/status/2105482281335034126
+2026-10-02 04:00:47,"it’s only Oct 2.
+i started Oct in late Sep so i’ve got plenty of time.",https://x.com/yuuki26/status/2105734689713741944
+2026-10-02 20:21:46,2nd research: planes with perspective https://x.com/yuuki26/status/2105981563494408630/photo/1,https://x.com/yuuki26/status/2105981563494408630
+2026-10-02 20:28:48,answer https://x.com/yuuki26/status/2105983331699769451/photo/1,https://x.com/yuuki26/status/2105983331699769451
+2026-10-02 20:31:05,https://pastebin.com/uLDTmypb,https://x.com/yuuki26/status/2105983905618911645
+2026-10-02 23:46:24,glad to get two done. i have one more study from my middle school years.,https://x.com/yuuki26/status/2106033059430883426
+2026-10-04 15:42:48,"1st research is automata and abstract numeration systems.
+2nd research is geometrical optics, projective geometry, and computer graphics. not that deep.",https://x.com/yuuki26/status/2106636133706940894
+2026-10-04 16:00:27,"3rd research is “inverse problems.”
+1, 1, 2, 3, 5, 8, 13
+what’s next?
+
+i couldn’t solve it at 15, 19, or 25.",https://x.com/yuuki26/status/2106640576586383762
+2026-10-07 22:17:01,"Maybe we should call it “the problem of finding a function from input and output.”
+It’s close to inverse problems.
+
+It’s part of inductive reasoning. There’s a thing called formal inductive inference
+https://en.wikipedia.org/wiki/Solomonoff's_theory_of_inductive_inference",https://x.com/yuuki26/status/2107822505599832070
+2026-10-07 23:22:45,"a sequence is a function whose input and output are numbers.
+here’s all the sequences i’ve ever come across:
+• 1, 1, 2, 3, 5, 8, ...
+• 0, 1, 2, 9, 44, 265, ...
+• 1, 5, 10, 50, 100, 500, ...
+• 0, 0, 0, 0, 0, 720, 15120, 191520, ...
+• 5, 61, 488, 4651, 41006, 373930, ...",https://x.com/yuuki26/status/2107839050027811148
+2026-10-07 23:22:46,"• 2, 3, 5, 7, 11, 13, ...
+• 2, 19, 23, 317, 1031, 49081, ...
+• 1, 5, 47, 733, 15907, 443825, ...",https://x.com/yuuki26/status/2107839053387407362
+2026-10-07 23:58:57,"i call the method for solving this “function brute force.”
+trying all combinations of python functions to find the one that matches",https://x.com/yuuki26/status/2107848159305363635
+2026-10-08 02:25:02,"another way is “to try slightly modified inputs.”
+for sequences, looking at adjacent terms means modifying the input by 1.
+
+cases where you can test any input are known as chosen plaintext attacks.",https://x.com/yuuki26/status/2107884920471421061
+2026-10-08 04:05:52,"1) how do we find it
+2) there are infinitely many functions
+even putting aside the definition of a function, if you only have “1, 1, 2, 3,” it’s simply not clear what sequence it is.",https://x.com/yuuki26/status/2107910296421752947
+2026-10-08 07:04:52,"3) where does the unidentified function come from
+if someone presents it, they know something. if nobody knows anything, nobody can present it (Meno’s paradox)",https://x.com/yuuki26/status/2107955343141835065
+2026-10-08 23:06:12,"4) approximation
+another idea is to estimate the function instead of finding it. a function whose input is a chess position and output is the best move, for example.",https://x.com/yuuki26/status/2108197273012437153
+2026-10-09 00:10:36,"the sun might not necessarily rise tomorrow, but it might just rise.
+1, 1, 2, 3 might just be a fibonacci sequence. making something that looks like it is what AI does",https://x.com/yuuki26/status/2108213478427357386
+2026-10-09 03:06:53,"the sequence i was researching when i was 13. i wonder if anyone can identify this.
+
+OoEBQM, VUCoKr, ZQBQLw, GuoD77, DxWkH6, lemqsE, lWuin4, 5UIP9a, Kqr8Bf, Zf0IJX, ...
+(for n = 0, 1, ...)",https://x.com/yuuki26/status/2108257841643651442
+2026-10-09 03:12:05,"from when i was 14. the one i solved but anyone can do
+
+TK/WiVy.Eg, FFv6QeUkUI, VJccjN6Z.E, Qt3AOuwdNg, uHiVv2kqyQ, 9XEC0/xMOY, 3jnXkHZA7o, o6azzr3IDo, NomQwHWi3w, x216y5ued., ...",https://x.com/yuuki26/status/2108259150665040354
+2026-10-09 03:29:46,"and the one from when i was 15 is open, but it turns out it was after i graduated from middle school.",https://x.com/yuuki26/status/2108263600964157570
+2026-10-09 05:21:06,"an unsolved sequence. preserved by a spanish researcher. the empty string becomes Qzj9XX8bq0
+
+Z3tAu9heL8, S3eQBBJrDQ, Y5I8t49F6s, f5TtIWXUPw, efNuuKQqTM, RebUsBv5kA, Cb7VaFcfaw, +yFSAoCEmU, 28GsVliJf4, ...
+(for n = 1, 2, ...)",https://x.com/yuuki26/status/2108291619200053457
+2026-10-09 05:31:38,i hope no one is reading my posts. i just leaked the whole theory on how to solve it.,https://x.com/yuuki26/status/2108294268943245416
+2026-10-09 05:50:32,gotta spread nonsense to throw you guys off. you should use genetic programming (it’s totally useless),https://x.com/yuuki26/status/2108299026693312620
+2026-10-09 19:56:32,woke up 😸👍,https://x.com/yuuki26/status/2108511927127400802
+2026-10-09 22:39:09,yesterday was tuesday but today is friday,https://x.com/yuuki26/status/2108552851035427264
+2026-10-10 01:34:19,https://pastebin.com/8hbC9Wxe,https://x.com/yuuki26/status/2108596935615795535
+2026-10-10 01:34:33,https://pastebin.com/1kSJjaxF,https://x.com/yuuki26/status/2108596990942859651
+2026-10-10 01:34:48,https://pastebin.com/DppP8vC5,https://x.com/yuuki26/status/2108597056541774082
+2026-10-11 00:04:59,"today’s sat¹ huh
+
+¹ saturday",https://x.com/yuuki26/status/2108936840028037602
+2026-10-11 00:07:13,ah it’s already sun,https://x.com/yuuki26/status/2108937404103143532
+2026-10-12 13:56:58,"Oct 2: started organizing 3rd research
+Oct 9: started working on open problem
+only 10 days in tho. supposed to just organize but doing actual research.",https://x.com/yuuki26/status/2109508601434054785
+2026-10-12 14:24:48,"will tackle it until Oct 20. my goal for Oct is organizing up to the 2nd, the last one from my middle school days (finished).",https://x.com/yuuki26/status/2109515607666548747
+2026-10-14 15:58:21,"turns out the open problem is difficult. it’s no big deal even if i solve it, and it takes months",https://x.com/yuuki26/status/2110263926973972618
+2026-10-14 16:10:41,look at this sunrise. doing math like that feels so stupid now https://x.com/yuuki26/status/2110267029387464705/photo/1,https://x.com/yuuki26/status/2110267029387464705
+2026-10-14 19:44:13,"5) proof of non-existence / domain knowledge
+this is the solution to a difficult problem.
+proving the function can’t be expressed in a certain language.",https://x.com/yuuki26/status/2110320768605433912
+2026-10-14 20:22:47,"whether it can be proven that’s the only fibonacci formula.
+i know another formula tho. ⌈(√e)ⁿ⁻¹⌉",https://x.com/yuuki26/status/2110330472144482355
+2026-10-15 11:03:20,"if someone dies leaving a sequence, examining their life history is most of the mathematical research.
+domain knowledge is crucial for the difficult problems.",https://x.com/yuuki26/status/2110552070097105371
+2026-10-15 14:22:56,watched p⚪️rn for the first time in a week. pretty crazy isn’t it,https://x.com/yuuki26/status/2110602301123834163
+2026-10-15 21:42:08,"a function is input and output.
+
+the definition of y = x² is the set
+{(1, 1), (2, 4), (3, 9), ...}.
+
+so saying “finding a function from input and output” feels like it’s already been found.",https://x.com/yuuki26/status/2110712831670911469
+2026-10-16 07:10:06,result: couldn’t actually “started working” even after a week and ended up doing preliminary research,https://x.com/yuuki26/status/2110855765112279068
+2026-10-16 13:12:07,"x search is down but yahoo realtime search works
+
+false earthquake warning (canceled) by japan meteorological agency
+https://search.yahoo.co.jp/realtime/search?p=%E5%8F%96%E3%82%8A%E6%B6%88%E3%81%97+%E6%B0%97%E8%B1%A1%E5%BA%81 https://twitter.com/livedoornews/status/2110942239853793325",https://x.com/yuuki26/status/2110946868134068583
+2026-10-16 14:35:09,"Paul Johnston’s SHA-1 implementation (2000–2002) has a bug in charCodeAt, which causes collisions with multibyte input.
+
+Analysts must have the domain knowledge that “if 黒薔薇 and 青薔薇 match, it’s PAJ (2000)”
+https://web.archive.org/web/20020414014934/http://pajhome.org.uk/crypt/md5/sha1src.html",https://x.com/yuuki26/status/2110967762252427753
+2026-10-16 16:28:58,"i miss so many things right in front of me, even after thinking hard.",https://x.com/yuuki26/status/2110996409059336618
+2026-10-16 16:32:48,there are two more problems from my middle school days.,https://x.com/yuuki26/status/2110997372021141977
+2026-10-16 18:54:29,"1. algebraic structure of plant breeding
+tulip red x red = orange
+orange x orange = yellow
+yellow x yellow = gold
+what kind of group this is, factorization, etc.",https://x.com/yuuki26/status/2111033026864099792
+2026-10-16 19:20:07,"2. there are fire, wind, ice, electric, etc. there’s also “gravity,” which halves HP.
+is “gravity” an element?
+building the grand unified theory.",https://x.com/yuuki26/status/2111039479389786157
+2026-10-16 19:45:30,"when i was a child, i wanted to create the super grandest unified theory.
+i’m surprised only i say this.
+why don’t people say grandest unified theory",https://x.com/yuuki26/status/2111045865863618884
+2026-10-17 08:40:36,"woke up after 10 hrs.
+
+(i mean after sleeping.)",https://x.com/yuuki26/status/2111240924588392625
+2026-10-17 21:51:00,"an old unsolved sequence from ~2003. the data is uncertain.
+
+UO1xgKKVlFh, TGkF0iu9xTP, FA1w7sXutju, BX2sWkkuopW, Rrnrhn7C4dr, ...
+(for n = 0, 1, ...)
+https://pastebin.com/qfqjbpDp",https://x.com/yuuki26/status/2111439838964760813
+2026-10-18 00:09:10,"886 outputs (only). the inputs are unknown except for the alnum above
+https://pastebin.com/NfkYEQfh",https://x.com/yuuki26/status/2111474608356614195
+2026-10-18 18:02:12,it’s a sequence of strings. though strings are numbers.,https://x.com/yuuki26/status/2111744644388438437
+2026-10-18 22:41:29,sorry i deleted the post. i made yuuki’s strings but the free chatgpt solved it in 30 min.,https://x.com/yuuki26/status/2111814931066880422
+2026-10-19 10:57:19,IM AWAAAAAAAAAKE,https://x.com/yuuki26/status/2112000108493672497
+2026-10-20 04:45:24,"researching 17 hours a day. thought about posting that i can only post “a,” but couldn’t even do that",https://x.com/yuuki26/status/2112268898431287772
+2026-10-20 15:54:43,had yesterday’s dinner. 5 hrs of sleep but going to get things done.,https://x.com/yuuki26/status/2112437338261590132
+2026-10-21 14:44:55,rain is the best!!!!!!!,https://x.com/yuuki26/status/2112782159371231710
+2026-10-21 20:00:30,"@no_tl
+% brew install --cask mactex-no-gui
+% brew install poppler
+% texfot --quiet --no-stderr cluttex -e lualatex formula.tex
+% pdftocairo -png -r 600 -singlefile formula.pdf formula
+https://pastebin.com/WBJLN89z",https://x.com/yuuki26/status/2112861581902262663
+2026-10-22 01:44:34,trying to solve my own ciphers made me realize how easily they can be broken.,https://x.com/yuuki26/status/2112948167927062586
+2026-10-22 02:56:55,time’s up and now i’m back to organizing the 1st and 2nd research topics.,https://x.com/yuuki26/status/2112966374578696577
+2026-10-23 04:05:45,"organized them
+https://github.com/wikinder/wikinder/wiki/yuuki%27s-research",https://x.com/yuuki26/status/2113346085972504582
+2026-10-23 15:10:36,"Jul 26, 2026: the day AI got smarter.
+i’ve spent 3 months looking back at the past and gathering problems.",https://x.com/yuuki26/status/2113513398474592441
+2026-10-23 15:42:53,starting Nov i’ll be reviewing the script to convert github wiki into a website.,https://x.com/yuuki26/status/2113521523650953306
+2026-10-24 18:14:07,"% gem install gollum-lib yard
+% yard gems
+% yard server --gems &
+% open http://localhost:8808
+https://www.rubydoc.info/gems/gollum-lib
+https://www.rubydoc.info/gems/gollum-rugged_adapter",https://x.com/yuuki26/status/2113921970559701056
+2026-10-24 18:14:18,"https://archive.today/https://www.rubydoc.info/gems/gollum-lib/Gollum/%2A
+https://archive.today/https://www.rubydoc.info/gems/gollum-rugged_adapter/Gollum/%2A
+
+https://web.archive.org/web/%2A/https://www.rubydoc.info/gems/gollum-lib/Gollum/%2A
+https://web.archive.org/web/%2A/https://www.rubydoc.info/gems/gollum-rugged_adapter/Gollum/%2A",https://x.com/yuuki26/status/2113922017313673709
+2026-10-24 19:45:27,"started sketching
+https://github.com/yuuki7/github-wiki-to-html",https://x.com/yuuki26/status/2113944957669298457
+2026-10-28 05:05:03,W⭐️O⭐️K⭐️E,https://x.com/yuuki26/status/2115172946574807153
+2026-10-28 07:46:50,"You Be the Grandpa and I Be the Grandma - Koresawa
+#nowplaying
+https://www.tiktok.com/music/You-Be-the-Grandpa-and-I-Be-the-Grandma-Chorus-Ver-7585493368193567489",https://x.com/yuuki26/status/2115213662227144767
+2026-10-28 09:41:04,"Free AIs
+Oct 17: DeepSeek-V4.1-Flash-1017
+Sep 28: Claude Sonnet 5.5
+Sep 22: GPT-6 Luna
+Sep 18: Qwen3.8-Omni-Flash
+Sep 2: Gemini 3.8 Flash https://twitter.com/yuuki26/status/2095013615514644748",https://x.com/yuuki26/status/2115242407994540067
+2026-10-28 10:12:02,I feel Gemini 3.8 Flash is the most unintelligent right now. GLM made the most progress with its UI.,https://x.com/yuuki26/status/2115250201938243933
+2026-10-28 11:16:44,Eiyōkan (emergency sweet bean jelly) i eat every day https://x.com/yuuki26/status/2115266483622473811/photo/1,https://x.com/yuuki26/status/2115266483622473811
+2026-10-30 17:22:27,going with curry today bc my sister told me to https://x.com/yuuki26/status/2116083297231282506/photo/1,https://x.com/yuuki26/status/2116083297231282506
+2026-10-30 18:31:16,went with curry https://x.com/yuuki26/status/2116100614379991043/photo/1,https://x.com/yuuki26/status/2116100614379991043
+2026-10-30 19:31:19,ugh she wants hamburger steak tomorrow https://x.com/yuuki26/status/2116115727128412264/photo/1,https://x.com/yuuki26/status/2116115727128412264
+2026-10-31 09:38:14,"You can’t access Muse yet (Muse isn't available)
+
+logged out, made a new account, and it worked
+4IV44A https://x.com/yuuki26/status/2116328859180429372/photo/1",https://x.com/yuuki26/status/2116328859180429372
+2026-10-31 11:21:05,"can’t read files/urls
+force ends with “Siri ended the conversation.” useless for now
+>Siri AI on macOS/iOS 27.2",https://x.com/yuuki26/status/2116354744860172367
+2026-10-31 12:12:22,https://x.com/yuuki26/status/2116367650058285458/photo/1,https://x.com/yuuki26/status/2116367650058285458
