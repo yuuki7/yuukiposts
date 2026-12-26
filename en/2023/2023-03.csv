@@ -1,16 +1,16 @@
 date,text,url
-2023-03-12 14:56:00,"i'd like to present my unpublished research.
+2023-03-12T14:56:00+09:00,"i'd like to present my unpublished research.
 first, vermouth in detective conan may be british.
 in the anime ep 177 ""Reunion with the Black Organization (Conan Part),"" she pronounced ""characters"" in the line ""I never saw any suspicious characters"" as in BE.",https://x.com/yuuki26/status/1634795357677965320
-2023-03-12 15:45:38,"i noticed this when i rewatched the entire DC anime series in sep 2020.
+2023-03-12T15:45:38+09:00,"i noticed this when i rewatched the entire DC anime series in sep 2020.
 vermouth was an actress who worked in the US, but her ethnicity is not explicitly stated. (cf. audrey hepburn)
 many fansites state that she is american without confirmation.",https://x.com/yuuki26/status/1634807844988940289
-2023-03-12 17:08:10,"next, i'd like to introduce a minishogi opening i developed.
+2023-03-12T17:08:10+09:00,"next, i'd like to introduce a minishogi opening i developed.
 after the standard S-24 S-42 B-34 B-32,
 Bx12 Gx P*23 is the Konno Attack (金野流急戦, Konno-ryū kyūsen) i discovered.
 the final move P*23 is a threatmate with Rx12 Kx G*22#
 https://lishogi.org/study/HRbhzcTb",https://x.com/yuuki26/status/1634828618475110400
-2023-03-12 17:26:54,"i discovered this line when i was playing against a weak minishogi app on android.
+2023-03-12T17:26:54+09:00,"i discovered this line when i was playing against a weak minishogi app on android.
 that was after 2011.
 
 according to lishogi's fairy stockfish, white's best responses are:
@@ -19,7 +19,7 @@ according to lishogi's fairy stockfish, white's best responses are:
 -12.4 S-31
 -11.5 R-21
 -0.7 B*22",https://x.com/yuuki26/status/1634833332474363905
-2023-03-12 18:06:35,"i'd also found B*33 to be the toughest response.
+2023-03-12T18:06:35+09:00,"i'd also found B*33 to be the toughest response.
 this opening could be called the Konno Trap.
 
 there's also a G-44 variation.
@@ -29,68 +29,68 @@ the best defenses are now:
 -7.3 R-21
 -2.0 B*33
 +6.0 Rx54",https://x.com/yuuki26/status/1634843316247461888
-2023-03-20 03:32:25,"i changed my username from yuukikonnobot to konyuuk.
+2023-03-20T03:32:25+09:00,"i changed my username from yuukikonnobot to konyuuk.
 my surname is konno and my given name is yuuki.
 i recently found this construction.
 twilog: https://twilog.org/konyuuk
 whotwi: https://en.whotwi.com/konyuuk",https://x.com/yuuki26/status/1637522430561501184
-2023-03-20 04:16:13,http://moa.party isn't working. now testing http://buffer.com,https://x.com/yuuki26/status/1637533450197409795
-2023-03-20 17:23:40,"i'd like to show you my prized shogi pieces.
+2023-03-20T04:16:13+09:00,http://moa.party isn't working. now testing http://buffer.com,https://x.com/yuuki26/status/1637533450197409795
+2023-03-20T17:23:40+09:00,"i'd like to show you my prized shogi pieces.
 this is the most simplified typeface called kurobori (黒彫)*.
 few people can read it, even advanced players.
 it's for highly intellectuals.
 (i placed the white pieces turned over for display.)
 
 *not sure why 黒 (black) is used here. https://twitter.com/yuuki26/status/1637731619128635392/photo/1",https://x.com/yuuki26/status/1637731619128635392
-2023-03-20 17:59:51,"i bought this on amazon jp around 2013 for about ¥5,000.
+2023-03-20T17:59:51+09:00,"i bought this on amazon jp around 2013 for about ¥5,000.
 it was sold under the name aoka kurobori (アオカ黒彫).
 aoka refers to acer rufinerve.
 the signature yamagami (山上) is printed on the king. this indicates horikoshi's https://www.shogi-horikoshi.com/ machine carving.",https://x.com/yuuki26/status/1637740725222756355
-2023-03-20 18:33:11,"this typeface is no longer in production.
+2023-03-20T18:33:11+09:00,"this typeface is no longer in production.
 it's harder to get new ones.
 most people besides me hate this because it's cryptic.",https://x.com/yuuki26/status/1637749115936284673
-2023-03-20 23:09:57,"still working on a complex number class in typescript for education.
+2023-03-20T23:09:57+09:00,"still working on a complex number class in typescript for education.
 https://github.com/konnyuuki/Complex.js
 
 i've given up on generating http://README.md from tsdoc for now and have the usual typedoc documentation deployed to the following gh-pages:
 https://konnyuuki.github.io/Complex.js/classes/Complex.html",https://x.com/yuuki26/status/1637818764241653764
-2023-03-21 03:57:03,"decided to go with eel today.
+2023-03-21T03:57:03+09:00,"decided to go with eel today.
 eat one pouch at a time or it'll be too salty bc it's covered with sauce.
 there's a japanese proverb unagi ni umeboshi (鰻に梅干し) which says eel and pickled plums taste good together. https://twitter.com/yuuki26/status/1637891016563761182/photo/1",https://x.com/yuuki26/status/1637891016563761182
-2023-03-21 04:07:20,"eels are so delicious that you shouldn't eat any other dish.
+2023-03-21T04:07:20+09:00,"eels are so delicious that you shouldn't eat any other dish.
 but i later had onions, komatsuna, aburaage and nameko with vinegar and soy sauce to get some fiber.",https://x.com/yuuki26/status/1637893604965486592
-2023-03-22 20:55:38,"Followed more people on #studytwt to spread my existence.
+2023-03-22T20:55:38+09:00,"Followed more people on #studytwt to spread my existence.
 Now many study tweets appear on my timeline, usually with a picture of their macbooks.",https://x.com/yuuki26/status/1638509737019834369
-2023-03-22 21:00:03,"I don't want to chat with my friends every minute of every day. I'd rather just report progress to each other occasionally.
+2023-03-22T21:00:03+09:00,"I don't want to chat with my friends every minute of every day. I'd rather just report progress to each other occasionally.
 Here I can build such a relationship with my virtual ""friends.""",https://x.com/yuuki26/status/1638510849445834755
-2023-03-23 02:19:10,woke up 2h ago. it was 12 am in japan. which means it's now 2 am,https://x.com/yuuki26/status/1638591158363332625
-2023-03-23 02:48:39,"I'd like to introduce my breakfast again.
+2023-03-23T02:19:10+09:00,woke up 2h ago. it was 12 am in japan. which means it's now 2 am,https://x.com/yuuki26/status/1638591158363332625
+2023-03-23T02:48:39+09:00,"I'd like to introduce my breakfast again.
 Fruit, coffee, muesli and yogurt.
 I've had the same breakfast every day for 3 years.
 Not that good but i can eat it without cooking. https://twitter.com/yuuki26/status/1638598580658118666/photo/1",https://x.com/yuuki26/status/1638598580658118666
-2023-03-23 04:37:27,"A 3x3 shogi (9マス将棋, 9-square shogi) problem i recently worked on.
+2023-03-23T04:37:27+09:00,"A 3x3 shogi (9マス将棋, 9-square shogi) problem i recently worked on.
 An underground game for highly intellectuals.
 
 Some of you may recognize me as the one who solved that game. That work is incomplete and hasn't been reviewed in years. https://twitter.com/yuuki26/status/1638625957136461827/photo/1",https://x.com/yuuki26/status/1638625957136461827
-2023-03-23 05:11:34,"Many pros would first consider Kx32 P-22 K-21 P-23+ L-31+ +P-22 K-11 K-23 (below).
+2023-03-23T05:11:34+09:00,"Many pros would first consider Kx32 P-22 K-21 P-23+ L-31+ +P-22 K-11 K-23 (below).
 However, black is already dead in this position.
 Where did we go wrong? https://twitter.com/yuuki26/status/1638634543417815041/photo/1",https://x.com/yuuki26/status/1638634543417815041
-2023-03-23 05:47:26,"The first move is Lx32. Responding to P22, we must drop N*33. This is the only way to win.
+2023-03-23T05:47:26+09:00,"The first move is Lx32. Responding to P22, we must drop N*33. This is the only way to win.
 Then P23+ N21+ P33 N22 P23 Nx Kx K21 P13+ L31+ P12 L32 (below).
 White's move here is the problem.
 Amateur's is, for example, N*11 or K13. https://twitter.com/yuuki26/status/1638643570507927552/photo/1",https://x.com/yuuki26/status/1638643570507927552
-2023-03-23 06:43:00,"P11 is the move here. If Kx, white can draw.
+2023-03-23T06:43:00+09:00,"P11 is the move here. If Kx, white can draw.
 Black declines with K31.
 Then N*21 is a trap.
 Black appears to win with (a) P*22, but it leads to a loss with N33+.
 Black still wins with (b) Lx, but P12! (below) is an incredible defense.
 What should we do now? https://twitter.com/yuuki26/status/1638657556662087680/photo/1",https://x.com/yuuki26/status/1638657556662087680
-2023-03-23 06:55:01,"N*33 Kx P*13. Took me an hour to finally figure it out.
+2023-03-23T06:55:01+09:00,"N*33 Kx P*13. Took me an hour to finally figure it out.
 This is still easy. I'll try a more challenging problem next time.",https://x.com/yuuki26/status/1638660580843360256
-2023-03-23 09:38:12,going to take a bath i try to clean while i bathe https://twitter.com/yuuki26/status/1638701645025644549/photo/1,https://x.com/yuuki26/status/1638701645025644549
-2023-03-23 18:40:43,slept 8 hours,https://x.com/yuuki26/status/1638838172082900992
-2023-03-24 04:27:14,"Natto, egg, rice, gim, onion, komatsuna, atsuage and nameko.
+2023-03-23T09:38:12+09:00,going to take a bath i try to clean while i bathe https://twitter.com/yuuki26/status/1638701645025644549/photo/1,https://x.com/yuuki26/status/1638701645025644549
+2023-03-23T18:40:43+09:00,slept 8 hours,https://x.com/yuuki26/status/1638838172082900992
+2023-03-24T04:27:14+09:00,"Natto, egg, rice, gim, onion, komatsuna, atsuage and nameko.
 I hate natto. Eat it last so as not to contaminate the other dishes.
 The whole point is that each dish is seasoned differently: natto sauce, soy sauce, salt and ponzu. This keeps you from getting bored. https://twitter.com/yuuki26/status/1638985776183787520/photo/1",https://x.com/yuuki26/status/1638985776183787520
-2023-03-24 04:41:22,recent catch very appreciated https://twitter.com/yuuki26/status/1638989333066838016/photo/1,https://x.com/yuuki26/status/1638989333066838016
-2023-03-25 14:02:25,@10N1Z yeah i haven't played for a long time but i recently got back into it for exercise,https://x.com/yuuki26/status/1639492913402105858
+2023-03-24T04:41:22+09:00,recent catch very appreciated https://twitter.com/yuuki26/status/1638989333066838016/photo/1,https://x.com/yuuki26/status/1638989333066838016
+2023-03-25T14:02:25+09:00,@10N1Z yeah i haven't played for a long time but i recently got back into it for exercise,https://x.com/yuuki26/status/1639492913402105858

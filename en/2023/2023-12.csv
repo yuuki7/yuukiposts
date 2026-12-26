@@ -1,5 +1,5 @@
 date,text,url
-2023-12-01 08:53:31,"End of Dec 2023 (estimated)
+2023-12-01T08:53:31+09:00,"End of Dec 2023 (estimated)
 cash at bank $4,000
 cash on hand $200
 total assets $4,200
@@ -8,36 +8,36 @@ liabilities $1,800
 
 net assets $2,400
 (converted ¥100 to $1) https://twitter.com/yuuki26/status/1702108158712283495",https://x.com/yuuki26/status/1730374530189938992
-2023-12-01 09:25:49,i bought food for $600 n kerosene for $300. (my estimate is after subtracting them.),https://x.com/yuuki26/status/1730382659652604141
-2023-12-01 12:04:24,"i wrote this program in 2007, at 13, when i first learned the \r and \a escape sequences, in Perl¹.
+2023-12-01T09:25:49+09:00,i bought food for $600 n kerosene for $300. (my estimate is after subtracting them.),https://x.com/yuuki26/status/1730382659652604141
+2023-12-01T12:04:24+09:00,"i wrote this program in 2007, at 13, when i first learned the \r and \a escape sequences, in Perl¹.
 
 ¹ the ancestor of Python.
 https://pastebin.com/urYbqfW5 https://twitter.com/yuuki26/status/1730065369652425195 https://twitter.com/yuuki26/status/1730422568665170255/photo/1",https://x.com/yuuki26/status/1730422568665170255
-2023-12-01 18:46:21,"my personal site is now available at:
+2023-12-01T18:46:21+09:00,"my personal site is now available at:
 • https://yuukikonno.com/
 • https://yuukikonno.pages.dev/
 • https://yuuki15.github.io/
 the last two should be accessible even if my domain expires.
 
 (repo) https://github.com/yuuki15/yuuki15.github.io",https://x.com/yuuki26/status/1730523723026043023
-2023-12-01 19:11:51,its hosted on both Cloudflare Pages n GitHub Pages. (CF is the primary.) still tuning.,https://x.com/yuuki26/status/1730530136989081630
-2023-12-01 19:19:07,"moved my blog to my site https://yuukikonno.com/blog/ n deleted this gist.
+2023-12-01T19:11:51+09:00,its hosted on both Cloudflare Pages n GitHub Pages. (CF is the primary.) still tuning.,https://x.com/yuuki26/status/1730530136989081630
+2023-12-01T19:19:07+09:00,"moved my blog to my site https://yuukikonno.com/blog/ n deleted this gist.
 
 (archive) https://archive.today/2023.12.01-101255/https://gist.github.com/yuuki15/6f4dd4a6ce7f5b23cd06f86394d17269 https://twitter.com/yuuki26/status/1726967073526682011",https://x.com/yuuki26/status/1730531966536302943
-2023-12-01 19:41:01,"i separated my Jekyll theme, named Plain Text.
+2023-12-01T19:41:01+09:00,"i separated my Jekyll theme, named Plain Text.
 still under development.
 its based on a theme i was working on in Feb-Mar 2022.
 https://github.com/jekyll-theme-plain-text/jekyll-theme-plain-text",https://x.com/yuuki26/status/1730537479529476541
-2023-12-01 20:48:04,"i put the game on gh-pages.
+2023-12-01T20:48:04+09:00,"i put the game on gh-pages.
 more accessible than the MIT site on the phone.
 https://yuukiscratch.github.io/flash/ https://twitter.com/yuuki26/status/1730065369652425195",https://x.com/yuuki26/status/1730554350840520832
-2023-12-02 01:08:42,just renamed Plain Text to Blank.,https://x.com/yuuki26/status/1730619945006887170
-2023-12-03 12:22:22,yuuki the man who bought cashews but forgot to eat them,https://x.com/yuuki26/status/1731151864035414057
-2023-12-03 16:14:07,"Baka & Test s1 ep1 (2010)
+2023-12-02T01:08:42+09:00,just renamed Plain Text to Blank.,https://x.com/yuuki26/status/1730619945006887170
+2023-12-03T12:22:22+09:00,yuuki the man who bought cashews but forgot to eat them,https://x.com/yuuki26/status/1731151864035414057
+2023-12-03T16:14:07+09:00,"Baka & Test s1 ep1 (2010)
 Himeji Mizuki's recovery exam at the end of the ep
 
 https://pastebin.com/LULB9wdG https://twitter.com/yuuki26/status/1731210184767250569/photo/1",https://x.com/yuuki26/status/1731210184767250569
-2023-12-03 17:00:04,"i'll turn my twitter into Yuuki Kindergarten.
+2023-12-03T17:00:04+09:00,"i'll turn my twitter into Yuuki Kindergarten.
 world's first kindergarten on the internet, for all ages.
 
 we do
@@ -45,63 +45,63 @@ we do
 • watch literature in animated short films.
 • play the piano with only 3 chords.
 •",https://x.com/yuuki26/status/1731221750971613188
-2023-12-05 14:50:40,"started posting my solutions to Project Euler (in C) on github.
+2023-12-05T14:50:40+09:00,"started posting my solutions to Project Euler (in C) on github.
 https://projecteuler.net/ https://twitter.com/yuuki26/status/1731913963439288527/photo/1",https://x.com/yuuki26/status/1731913963439288527
-2023-12-05 14:52:37,(repo) https://github.com/yuuki15/project-euler https://twitter.com/yuuki26/status/1731914451610112035/photo/1,https://x.com/yuuki26/status/1731914451610112035
-2023-12-05 19:51:45,woah i forgot to return 0; in all my code,https://x.com/yuuki26/status/1731989729833316784
-2023-12-06 08:22:41,bear 😊,https://x.com/yuuki26/status/1732178708541132908
-2023-12-06 20:50:29,"in case my github is taken down, pls refer to:
+2023-12-05T14:52:37+09:00,(repo) https://github.com/yuuki15/project-euler https://twitter.com/yuuki26/status/1731914451610112035/photo/1,https://x.com/yuuki26/status/1731914451610112035
+2023-12-05T19:51:45+09:00,woah i forgot to return 0; in all my code,https://x.com/yuuki26/status/1731989729833316784
+2023-12-06T08:22:41+09:00,bear 😊,https://x.com/yuuki26/status/1732178708541132908
+2023-12-06T20:50:29+09:00,"in case my github is taken down, pls refer to:
 ⑴ https://archive.today/https://github.com/yuuki15/%2A
 ⑵ https://web.archive.org/web/*/https://raw.githubusercontent.com/yuuki15%2A
 
 gist
 ⑴ https://archive.today/https://gist.github.com/yuuki15/%2A
 ⑵ https://web.archive.org/web/*/https://gist.githubusercontent.com/yuuki15%2A",https://x.com/yuuki26/status/1732366899584115171
-2023-12-10 07:35:56,"gonna tweet abt project euler again for my mint
+2023-12-10T07:35:56+09:00,"gonna tweet abt project euler again for my mint
 https://min.togetter.com/r1GcW6O",https://x.com/yuuki26/status/1733616494867796050
-2023-12-10 07:41:11,sry for the duplicate information,https://x.com/yuuki26/status/1733617816484384849
-2023-12-10 07:48:43,ima perfectionist n tempted to revise my post many times,https://x.com/yuuki26/status/1733619713316426212
-2023-12-10 08:08:33,gonnasleepforabit,https://x.com/yuuki26/status/1733624704219431127
-2023-12-10 18:21:57,"I started Project Euler.
+2023-12-10T07:41:11+09:00,sry for the duplicate information,https://x.com/yuuki26/status/1733617816484384849
+2023-12-10T07:48:43+09:00,ima perfectionist n tempted to revise my post many times,https://x.com/yuuki26/status/1733619713316426212
+2023-12-10T08:08:33+09:00,gonnasleepforabit,https://x.com/yuuki26/status/1733624704219431127
+2023-12-10T18:21:57+09:00,"I started Project Euler.
 https://projecteuler.net/
 
 I started posting my C solutions on GitHub.
 https://github.com/yuuki15/project-euler
 
 i chose C89 for archeology. tho it's still used in many projects such as curl.",https://x.com/yuuki26/status/1733779073661644907
-2023-12-10 19:10:05,"#1
+2023-12-10T19:10:05+09:00,"#1
 https://projecteuler.net/problem=1 https://twitter.com/yuuki26/status/1733791184752148927/photo/1",https://x.com/yuuki26/status/1733791184752148927
-2023-12-10 19:38:27,"this may not be controversial.
+2023-12-10T19:38:27+09:00,"this may not be controversial.
 A ""filter"" pattern.
 in ruby:
 % ruby -e 'puts (1 .. 999).filter { |i| i % 3 == 0 || i % 5 == 0 }.sum'
 i.e., generates all the numbers and extracts those that meet the condition.
 https://github.com/yuuki15/project-euler/blob/main/src/0001.c https://twitter.com/yuuki26/status/1733798325768613979/photo/1",https://x.com/yuuki26/status/1733798325768613979
-2023-12-10 19:50:23,"#2
+2023-12-10T19:50:23+09:00,"#2
 https://projecteuler.net/problem=2 https://twitter.com/yuuki26/status/1733801328068247881/photo/1",https://x.com/yuuki26/status/1733801328068247881
-2023-12-10 19:54:23,"Another ""filter"" pattern.
+2023-12-10T19:54:23+09:00,"Another ""filter"" pattern.
 this kind of assignment in a condition may be common in C.
 
 Fibonacci seems to have defined fibonacci numbers in this way.
 https://github.com/yuuki15/project-euler/blob/main/src/0002.c https://twitter.com/yuuki26/status/1733802335502307747/photo/1",https://x.com/yuuki26/status/1733802335502307747
-2023-12-10 20:32:35,"#3
+2023-12-10T20:32:35+09:00,"#3
 https://projecteuler.net/problem=3 https://twitter.com/yuuki26/status/1733811946452046165/photo/1",https://x.com/yuuki26/status/1733811946452046165
-2023-12-10 20:32:35,"Gets complicated.
+2023-12-10T20:32:35+09:00,"Gets complicated.
 the most naive approach: trial division.
 
 this is a way to ""return"" an array from a C function.
 (i.e., pass the reference (aka pointer) and modify the value.)
 https://github.com/yuuki15/project-euler/blob/main/src/0003.c https://twitter.com/yuuki26/status/1733811948893155397/photo/1",https://x.com/yuuki26/status/1733811948893155397
-2023-12-10 22:52:09,"C89 has no long long or int64_t (or stdint.h).
+2023-12-10T22:52:09+09:00,"C89 has no long long or int64_t (or stdint.h).
 (≥ C99 has them all, with int64_t being optional.)
 
 i assumed that someone has provided stdint.h and int64_t.",https://x.com/yuuki26/status/1733847069587345840
-2023-12-11 00:39:08,"#4
+2023-12-11T00:39:08+09:00,"#4
 https://projecteuler.net/problem=4 https://twitter.com/yuuki26/status/1733873994766676224/photo/1",https://x.com/yuuki26/status/1733873994766676224
-2023-12-11 00:39:09,"Gets even more complicated.
+2023-12-11T00:39:09+09:00,"Gets even more complicated.
 bc it's C.
 https://github.com/yuuki15/project-euler/blob/main/src/0004.c https://twitter.com/yuuki26/status/1733873997329428493/photo/1",https://x.com/yuuki26/status/1733873997329428493
-2023-12-11 00:54:44,"#include <limits.h>
+2023-12-11T00:54:44+09:00,"#include <limits.h>
 #include <math.h>
 #include <stdlib.h>
 char *str = malloc((int)log10(LONG_MAX) + 3);
@@ -109,71 +109,71 @@ char *str = malloc((int)log10(LONG_MAX) + 3);
 may be better than the fixed buffer.
 in that case, the use of sprintf (and strcpy) is fine imo.
 no snprintf in C89 anyway.",https://x.com/yuuki26/status/1733877920215839006
-2023-12-11 01:03:27,"in perl:
+2023-12-11T01:03:27+09:00,"in perl:
 
 https://pastebin.com/4NtmWZgx https://twitter.com/yuuki26/status/1733880114495328273/photo/1",https://x.com/yuuki26/status/1733880114495328273
-2023-12-11 03:49:02,"i plan to start living in a metaverse in the near future, like OZ from Summer Wars (2009). https://twitter.com/yuuki26/status/1733921784628470095/photo/1",https://x.com/yuuki26/status/1733921784628470095
-2023-12-11 04:07:38,or should i say i'm going back.,https://x.com/yuuki26/status/1733926463508820102
-2023-12-11 04:15:37,"before 2010, there were many metaverses:
+2023-12-11T03:49:02+09:00,"i plan to start living in a metaverse in the near future, like OZ from Summer Wars (2009). https://twitter.com/yuuki26/status/1733921784628470095/photo/1",https://x.com/yuuki26/status/1733921784628470095
+2023-12-11T04:07:38+09:00,or should i say i'm going back.,https://x.com/yuuki26/status/1733926463508820102
+2023-12-11T04:15:37+09:00,"before 2010, there were many metaverses:
 • Monachat, Project Machi, Bar Gikoppoi Online, Livly Island, AtGames, Nicotto Town, Ameba Pigg, Second Life, …
 
 every 14 year old who had a computer lived in them.",https://x.com/yuuki26/status/1733928473918390454
-2023-12-11 04:34:13,the iPhone revolution and the end of Adobe Flash made them lost inventions.,https://x.com/yuuki26/status/1733933155566923887
-2023-12-11 04:50:45,"since 2010, we've lived in the largest metaverse today, Twitter (or X).
+2023-12-11T04:34:13+09:00,the iPhone revolution and the end of Adobe Flash made them lost inventions.,https://x.com/yuuki26/status/1733933155566923887
+2023-12-11T04:50:45+09:00,"since 2010, we've lived in the largest metaverse today, Twitter (or X).
 
 Twitter has given us a new way of life: posting our thoughts every second.",https://x.com/yuuki26/status/1733937314991128578
-2023-12-11 05:11:01,"it raised our IQ by +50.
+2023-12-11T05:11:01+09:00,"it raised our IQ by +50.
 i tweeted every equation i solved every second n now i'm a mathematician.
 
 our new metaverse will replace this role, or X will remain, or X will be 3D.",https://x.com/yuuki26/status/1733942416825045230
-2023-12-11 06:14:24,"Roblox is quite different from OZ imo.
+2023-12-11T06:14:24+09:00,"Roblox is quite different from OZ imo.
 
 a VR headset may be a must in any case.
 bc the UX is totally different.
 none are practical yet, tho.",https://x.com/yuuki26/status/1733958365561122996
-2023-12-12 07:19:36,"i dont want anyone to know
+2023-12-12T07:19:36+09:00,"i dont want anyone to know
 but im actually #1 in the world at this.
 
 this means that every time my friends play PoGo i receive money.
 pls keep this strictly between us. https://twitter.com/yuuki26/status/1734337160424079662/photo/1",https://x.com/yuuki26/status/1734337160424079662
-2023-12-12 07:26:42,its normally 2 or so ofc. 2099 is insane.,https://x.com/yuuki26/status/1734338947231146257
-2023-12-14 09:29:17,"justarted tiktok. js posted the video i took in May.
+2023-12-12T07:26:42+09:00,its normally 2 or so ofc. 2099 is insane.,https://x.com/yuuki26/status/1734338947231146257
+2023-12-14T09:29:17+09:00,"justarted tiktok. js posted the video i took in May.
 https://www.tiktok.com/@yuuki155/video/7312199872550014209",https://x.com/yuuki26/status/1735094573414724035
-2023-12-14 10:01:33,"i used a song called Dream Engine.
+2023-12-14T10:01:33+09:00,"i used a song called Dream Engine.
 heard it in someone's video n stole it.
 
 i generally like shorter versions of songs on tiktok. 13 secs is enough.
 https://youtu.be/XqO9x8rMHV4",https://x.com/yuuki26/status/1735102694807814480
-2023-12-16 00:37:56,"my food log on ig has reached 300 posts, which i started on May 25.
+2023-12-16T00:37:56+09:00,"my food log on ig has reached 300 posts, which i started on May 25.
 https://www.instagram.com/yuuki321/
 
 (linktree) https://yuukikonno.com/ https://twitter.com/yuuki26/status/1735685630145790049/photo/1",https://x.com/yuuki26/status/1735685630145790049
-2023-12-16 00:56:48,"i dont post every day.
+2023-12-16T00:56:48+09:00,"i dont post every day.
 started this bc i never use ig.
 i wanted to answer the question, ""what do you eat?""",https://x.com/yuuki26/status/1735690380748673030
-2023-12-18 06:15:16,https://twitter.com/yuuki26/status/1736495301114900741/photo/1,https://x.com/yuuki26/status/1736495301114900741
-2023-12-18 07:07:38,@04janno i dont think i said anything‥ maybe 🧸 was talking,https://x.com/yuuki26/status/1736508476699119753
-2023-12-27 00:41:43,"2023 was the first year i followed someone on twitter.
+2023-12-18T06:15:16+09:00,https://twitter.com/yuuki26/status/1736495301114900741/photo/1,https://x.com/yuuki26/status/1736495301114900741
+2023-12-18T07:07:38+09:00,@04janno i dont think i said anything‥ maybe 🧸 was talking,https://x.com/yuuki26/status/1736508476699119753
+2023-12-27T00:41:43+09:00,"2023 was the first year i followed someone on twitter.
 
 i saw real english for the first time.
 even DeepL can only output sentences like ""This sentence is six words long.""",https://x.com/yuuki26/status/1739672850313732324
-2023-12-27 00:51:27,"i first learned istg, rcbyf, or proomf things n now i'm very fluent in english.",https://x.com/yuuki26/status/1739675298554110316
-2023-12-27 01:48:30,@idelaleine yea it was actually fun to compare it to japanese twt tho,https://x.com/yuuki26/status/1739689655828873699
-2023-12-30 20:59:39,"I'm at my parents' house.
+2023-12-27T00:51:27+09:00,"i first learned istg, rcbyf, or proomf things n now i'm very fluent in english.",https://x.com/yuuki26/status/1739675298554110316
+2023-12-27T01:48:30+09:00,@idelaleine yea it was actually fun to compare it to japanese twt tho,https://x.com/yuuki26/status/1739689655828873699
+2023-12-30T20:59:39+09:00,"I'm at my parents' house.
 n im in this secret base room.
 everyone pls gather here. https://twitter.com/yuuki26/status/1741066517884604778/photo/1",https://x.com/yuuki26/status/1741066517884604778
-2023-12-30 21:34:02,"tea n coffee. (n sweet bun.)
+2023-12-30T21:34:02+09:00,"tea n coffee. (n sweet bun.)
 there's also coke n monster.
 pls sit on the couch. https://twitter.com/yuuki26/status/1741075170586955834/photo/1",https://x.com/yuuki26/status/1741075170586955834
-2023-12-30 22:01:11,pls help yourself to the free coffee. https://twitter.com/yuuki26/status/1741081999597576254/photo/1,https://x.com/yuuki26/status/1741081999597576254
-2023-12-30 22:08:32,i found this big cup good. mom told me it was for natto,https://x.com/yuuki26/status/1741083851684782512
-2023-12-30 22:58:03,"just reset my 12"" MacBook (Early 2016).
+2023-12-30T22:01:11+09:00,pls help yourself to the free coffee. https://twitter.com/yuuki26/status/1741081999597576254/photo/1,https://x.com/yuuki26/status/1741081999597576254
+2023-12-30T22:08:32+09:00,i found this big cup good. mom told me it was for natto,https://x.com/yuuki26/status/1741083851684782512
+2023-12-30T22:58:03+09:00,"just reset my 12"" MacBook (Early 2016).
 (Core m3-6Y30, 8GB RAM, 256GB SSD)
 
 installed Windows 10 via Boot Camp.",https://x.com/yuuki26/status/1741096311506534835
-2023-12-30 23:11:06,"installed brave, vscode, n google japanese input on both mac n win.",https://x.com/yuuki26/status/1741099597664071889
-2023-12-30 23:39:36,installed command line tools n homebrew on mac.,https://x.com/yuuki26/status/1741106770544644328
-2023-12-31 00:07:58,"i don't set a password on my laptop.
+2023-12-30T23:11:06+09:00,"installed brave, vscode, n google japanese input on both mac n win.",https://x.com/yuuki26/status/1741099597664071889
+2023-12-30T23:39:36+09:00,installed command line tools n homebrew on mac.,https://x.com/yuuki26/status/1741106770544644328
+2023-12-31T00:07:58+09:00,"i don't set a password on my laptop.
 
 Enabling sudo w/o password
 first set a temporary password, then
@@ -181,17 +181,17 @@ first set a temporary password, then
 
 change the %admin line to
 %admin          ALL = (ALL) NOPASSWD: ALL",https://x.com/yuuki26/status/1741113907467419918
-2023-12-31 01:13:37,"js set up ShogiGUI http://shogigui.siganus.com/ n Suisho5-YaneuraOu-v7.6.3 https://github.com/mizar/YaneuraOu/releases on win10.
+2023-12-31T01:13:37+09:00,"js set up ShogiGUI http://shogigui.siganus.com/ n Suisho5-YaneuraOu-v7.6.3 https://github.com/mizar/YaneuraOu/releases on win10.
 
 only got 815,000 nodes per second. (<half the performance of a 📱.) https://twitter.com/yuuki26/status/1741130429581701592/photo/1",https://x.com/yuuki26/status/1741130429581701592
-2023-12-31 01:46:45,"i did some registry tweaks.
+2023-12-31T01:46:45+09:00,"i did some registry tweaks.
 (scrolling direction, taskbar hiding, displaying seconds on the clock, etc.)",https://x.com/yuuki26/status/1741138765899313539
-2023-12-31 03:19:08,"i go to the dentist on Dec 20 every year.
+2023-12-31T03:19:08+09:00,"i go to the dentist on Dec 20 every year.
 3/20, 6/20, 9/20, 12/20
 i'll be the man with the cleanest teeth in the world on christmas.",https://x.com/yuuki26/status/1741162015421268273
-2023-12-31 03:23:56,wasn't able to tweet bc of my winter depression.,https://x.com/yuuki26/status/1741163223389196692
-2023-12-31 04:21:06,"took a ♨️
+2023-12-31T03:23:56+09:00,wasn't able to tweet bc of my winter depression.,https://x.com/yuuki26/status/1741163223389196692
+2023-12-31T04:21:06+09:00,"took a ♨️
 
 (i mean, bath)",https://x.com/yuuki26/status/1741177608509731305
-2023-12-31 04:28:31,gon sleep w 🐶🐻 https://twitter.com/yuuki26/status/1741179477898485992/photo/1,https://x.com/yuuki26/status/1741179477898485992
-2023-12-31 23:38:19,staying at a super luxury hotel rn. its 23:30 n im using 🍎15 night mode https://twitter.com/yuuki26/status/1741468835444621409/photo/1,https://x.com/yuuki26/status/1741468835444621409
+2023-12-31T04:28:31+09:00,gon sleep w 🐶🐻 https://twitter.com/yuuki26/status/1741179477898485992/photo/1,https://x.com/yuuki26/status/1741179477898485992
+2023-12-31T23:38:19+09:00,staying at a super luxury hotel rn. its 23:30 n im using 🍎15 night mode https://twitter.com/yuuki26/status/1741468835444621409/photo/1,https://x.com/yuuki26/status/1741468835444621409

@@ -1,19 +1,19 @@
 date,text,url
-2023-07-04 00:39:27,"working on a calculator project i started 4 years ago
+2023-07-04T00:39:27+09:00,"working on a calculator project i started 4 years ago
 https://calcultor.github.io/
 
 im using Peggy (formerly PEG.js) to generate a parser from the formal grammar
 https://github.com/calcultor/calcultor.github.io/blob/main/src/Expression.pegjs",https://x.com/yuuki26/status/1675892013592395777
-2023-07-04 00:50:44,"the shunting yard algorithm cant be used for mathematical expressions.
+2023-07-04T00:50:44+09:00,"the shunting yard algorithm cant be used for mathematical expressions.
 it only works with infix notation.
 it cant handle unary operations such as -2.",https://x.com/yuuki26/status/1675894854163787780
-2023-07-04 01:05:48,"seems theres such a thing as a parser generator.
+2023-07-04T01:05:48+09:00,"seems theres such a thing as a parser generator.
 
 with ANTLR4, you cant write evaluation code in the grammar, which i found difficult. so im using peggyjs",https://x.com/yuuki26/status/1675898643755171843
-2023-07-04 01:08:47,"% sudo npm install -g peggy
+2023-07-04T01:08:47+09:00,"% sudo npm install -g peggy
 % peggy --format es -o src/Expression.mjs src/Expression.pegjs",https://x.com/yuuki26/status/1675899398528675842
-2023-07-04 01:18:51,june 30 i dropped the AC adapter on top of my macbook and the screen was damaged,https://x.com/yuuki26/status/1675901929929555968
-2023-07-30 18:53:55,@kiaglaya hii actually i read your tweet and thought you sounded like me,https://x.com/yuuki26/status/1685589531838537728
-2023-07-30 19:05:33,"@kiaglaya i wanted to joke that i see tons of images of schoolgirls (in uniform) as pinterest gives me images similar to what ive seen
+2023-07-04T01:18:51+09:00,june 30 i dropped the AC adapter on top of my macbook and the screen was damaged,https://x.com/yuuki26/status/1675901929929555968
+2023-07-30T18:53:55+09:00,@kiaglaya hii actually i read your tweet and thought you sounded like me,https://x.com/yuuki26/status/1685589531838537728
+2023-07-30T19:05:33+09:00,"@kiaglaya i wanted to joke that i see tons of images of schoolgirls (in uniform) as pinterest gives me images similar to what ive seen
 
 that was a sexist inappropriate joke sorry",https://x.com/yuuki26/status/1685592458066116609

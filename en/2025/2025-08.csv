@@ -1,15 +1,15 @@
 date,text,url
-2025-08-01 12:23:36,Breaking: 5 months left,https://x.com/yuuki26/status/1951121607860142495
-2025-08-01 17:59:51,"Current code.
+2025-08-01T12:23:36+09:00,Breaking: 5 months left,https://x.com/yuuki26/status/1951121607860142495
+2025-08-01T17:59:51+09:00,"Current code.
 100 million ⇢ 16 seconds (3.8 MB)
 4.3 billion ⇢ 12 minutes (171 MB)
 python wheel sieve of eratosthenes prime bitmap
 https://pastebin.com/J6TWqCaH https://x.com/yuuki26/status/1951206230451495200/photo/1",https://x.com/yuuki26/status/1951206230451495200
-2025-08-01 18:47:01,"got slightly faster using bitwise ops etc.
+2025-08-01T18:47:01+09:00,"got slightly faster using bitwise ops etc.
 4.3 billion ⇢ 9 minutes
 https://pastebin.com/1NRX1K03",https://x.com/yuuki26/status/1951218101015765419
-2025-08-01 18:58:24,why doesn't everyone use sunset dark mode? i think it's nice when it gets dark at sunset,https://x.com/yuuki26/status/1951220963141411023
-2025-08-02 14:38:23,"yuuki's python lesson
+2025-08-01T18:58:24+09:00,why doesn't everyone use sunset dark mode? i think it's nice when it gets dark at sunset,https://x.com/yuuki26/status/1951220963141411023
+2025-08-02T14:38:23+09:00,"yuuki's python lesson
 
 print(""poop"") outputs poop
 strings need quotes """"
@@ -19,182 +19,182 @@ print(poop) outputs the variable poop
 poop = 1
 print(poop)
 this outputs 1",https://x.com/yuuki26/status/1951517915125035363
-2025-08-02 15:37:47,"def get_index(n): return n // 3 - 1
+2025-08-02T15:37:47+09:00,"def get_index(n): return n // 3 - 1
 
 was actually enough. for both n = 3i + 5 and n = 3i + 4, you can write i = n // 3 - 1.",https://x.com/yuuki26/status/1951532864379482385
-2025-08-02 23:32:38,"100 million ⇢ 6 seconds
+2025-08-02T23:32:38+09:00,"100 million ⇢ 6 seconds
 4.3 billion ⇢ 7 minutes
 fixed the code. maybe the best we can do in python
 https://pastebin.com/EGUPwvtZ https://x.com/yuuki26/status/1951652366543200505/photo/1 https://twitter.com/yuuki26/status/1951206230451495200",https://x.com/yuuki26/status/1951652366543200505
-2025-08-03 00:14:50,"exactly with powers of 10.
+2025-08-03T00:14:50+09:00,"exactly with powers of 10.
 primes less than N:
 100 million ⇢ 6 seconds
 1 billion ⇢ 1 minute 20 seconds
 10 billion ⇢ 17 minutes",https://x.com/yuuki26/status/1951662987334340934
-2025-08-03 00:18:02,"having a plain mapo hamburg steak today. recently learned about total fat (didn't know that?!) it's about oiliness, right...?",https://x.com/yuuki26/status/1951663789226541339
-2025-08-03 02:15:54,"i watch a kabukicho livestream at night. in rural areas, staying up all night seems abnormal, but in tokyo, it's normal to be jobless and wander around at 2am
+2025-08-03T00:18:02+09:00,"having a plain mapo hamburg steak today. recently learned about total fat (didn't know that?!) it's about oiliness, right...?",https://x.com/yuuki26/status/1951663789226541339
+2025-08-03T02:15:54+09:00,"i watch a kabukicho livestream at night. in rural areas, staying up all night seems abnormal, but in tokyo, it's normal to be jobless and wander around at 2am
 https://www.youtube.com/live/gFRtAAmiFbE",https://x.com/yuuki26/status/1951693453106053393
-2025-08-03 03:45:26,isn't my jpn pinned super cool? got 12k impressions. https://twitter.com/yuuki170/status/1923398188158906707,https://x.com/yuuki26/status/1951715983221313935
-2025-08-03 13:07:26,"i'm using the fact that primes ≥5 are of the form 6k + {1, 5}.
+2025-08-03T03:45:26+09:00,isn't my jpn pinned super cool? got 12k impressions. https://twitter.com/yuuki170/status/1923398188158906707,https://x.com/yuuki26/status/1951715983221313935
+2025-08-03T13:07:26+09:00,"i'm using the fact that primes ≥5 are of the form 6k + {1, 5}.
 
 primes ≥7 are of the form 30k + {1, 7, 11, 13, 17, 19, 23, 29}. might be better to use this.",https://x.com/yuuki26/status/1951857416246563192
-2025-08-03 13:08:20,"primes ≥11 are of the form 210k + {1, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 121, 127, 131, 137, 139, 143, 149, 151, 157, 163, 167, 169, 173, 179, 181, 187, 191, 193, 197, 199, 209}",https://x.com/yuuki26/status/1951857644295033306
-2025-08-03 13:50:11,might be better to write it in c++. probably as unreadable as python,https://x.com/yuuki26/status/1951868174044967116
-2025-08-03 15:15:27,took a bath,https://x.com/yuuki26/status/1951889630946574787
-2025-08-03 16:37:00,reviewing the web service code a little. the one that loads the prime table.,https://x.com/yuuki26/status/1951910155425034274
-2025-08-04 12:27:39,"i spent a whole week writing python
+2025-08-03T13:08:20+09:00,"primes ≥11 are of the form 210k + {1, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97, 101, 103, 107, 109, 113, 121, 127, 131, 137, 139, 143, 149, 151, 157, 163, 167, 169, 173, 179, 181, 187, 191, 193, 197, 199, 209}",https://x.com/yuuki26/status/1951857644295033306
+2025-08-03T13:50:11+09:00,might be better to write it in c++. probably as unreadable as python,https://x.com/yuuki26/status/1951868174044967116
+2025-08-03T15:15:27+09:00,took a bath,https://x.com/yuuki26/status/1951889630946574787
+2025-08-03T16:37:00+09:00,reviewing the web service code a little. the one that loads the prime table.,https://x.com/yuuki26/status/1951910155425034274
+2025-08-04T12:27:39+09:00,"i spent a whole week writing python
 decided to start my summer break today.",https://x.com/yuuki26/status/1952209791213842544
-2025-08-04 15:26:14,"slept 2.5 hours, total 10",https://x.com/yuuki26/status/1952254736356241885
-2025-08-04 17:55:05,divisible by 3 ⟺ digit sum is divisible by 3,https://x.com/yuuki26/status/1952292193575612657
-2025-08-04 18:33:44,deleted the post bc i made a mistake,https://x.com/yuuki26/status/1952301922360152110
-2025-08-04 22:04:15,"Substrings of 123456789 (and more)
+2025-08-04T15:26:14+09:00,"slept 2.5 hours, total 10",https://x.com/yuuki26/status/1952254736356241885
+2025-08-04T17:55:05+09:00,divisible by 3 ⟺ digit sum is divisible by 3,https://x.com/yuuki26/status/1952292193575612657
+2025-08-04T18:33:44+09:00,deleted the post bc i made a mistake,https://x.com/yuuki26/status/1952301922360152110
+2025-08-04T22:04:15+09:00,"Substrings of 123456789 (and more)
 numbers not listed are divisible by 3.
 
 primes: 23456789, 4567,
 76543,
 34543, 345676543, 34567876543, 787, 7654567
 https://pastebin.com/YYpEU9vQ https://x.com/yuuki26/status/1952354896998473933/photo/1",https://x.com/yuuki26/status/1952354896998473933
-2025-08-04 22:30:07,"palindromic numbers with even digits like 123321 seem to be multiples of 11, so they're excluded.",https://x.com/yuuki26/status/1952361408013942907
-2025-08-04 22:49:52,"@no_tl
+2025-08-04T22:30:07+09:00,"palindromic numbers with even digits like 123321 seem to be multiples of 11, so they're excluded.",https://x.com/yuuki26/status/1952361408013942907
+2025-08-04T22:49:52+09:00,"@no_tl
 % python3 substring-primes\.py | column -ts $'\t'
 
 https://pastebin.com/SHW8LLqp https://twitter.com/yuuki26/status/1952354896998473933",https://x.com/yuuki26/status/1952366377861624286
-2025-08-04 23:32:17,"7 and 49 are multiples of 7.
+2025-08-04T23:32:17+09:00,"7 and 49 are multiples of 7.
 749 is also a multiple of 7.
 (from long division)",https://x.com/yuuki26/status/1952377051773640724
-2025-08-04 23:52:37,"I plan to publish this and donate it to the National Diet Library.
+2025-08-04T23:52:37+09:00,"I plan to publish this and donate it to the National Diet Library.
 Numbers won't change in 1000 years. I believe they're the foundation of human knowledge.",https://x.com/yuuki26/status/1952382169835290916
-2025-08-04 23:56:45,The book's title will be Easy Math.,https://x.com/yuuki26/status/1952383208445632691
-2025-08-05 00:18:38,"1145141 and 14514191981 are primes.
+2025-08-04T23:56:45+09:00,The book's title will be Easy Math.,https://x.com/yuuki26/status/1952383208445632691
+2025-08-05T00:18:38+09:00,"1145141 and 14514191981 are primes.
 so are 1451, 51419, and 14191981.
 
 (purely mathematical fact, unrelated to the japanese meme from the video ""a midsummer night's lewd dream"")",https://x.com/yuuki26/status/1952388718490239227
-2025-08-05 00:53:55,are numbers only about being prime or not...? is it like a brain teaser bc odd/even is too easy...? maybe addition stuff is too complex,https://x.com/yuuki26/status/1952397594652446961
-2025-08-05 01:00:37,"however, math is boring.
+2025-08-05T00:53:55+09:00,are numbers only about being prime or not...? is it like a brain teaser bc odd/even is too easy...? maybe addition stuff is too complex,https://x.com/yuuki26/status/1952397594652446961
+2025-08-05T01:00:37+09:00,"however, math is boring.
 kanji quizzes are more enjoyable.",https://x.com/yuuki26/status/1952399283564511420
-2025-08-05 01:06:40,"however, kanji might change in 1000 years. it only works for japanese speakers anyway, so i guess i'll bet on numbers",https://x.com/yuuki26/status/1952400806226891119
-2025-08-05 03:49:09,i'll forbid myself from doing math research starting tomorrow.,https://x.com/yuuki26/status/1952441695980683710
-2025-08-05 03:50:55,because i planned to clean my house today but couldn't,https://x.com/yuuki26/status/1952442142082703410
-2025-08-05 13:51:15,woke up 😊,https://x.com/yuuki26/status/1952593217943216245
-2025-08-05 14:58:48,"ways to make money for nothing
+2025-08-05T01:06:40+09:00,"however, kanji might change in 1000 years. it only works for japanese speakers anyway, so i guess i'll bet on numbers",https://x.com/yuuki26/status/1952400806226891119
+2025-08-05T03:49:09+09:00,i'll forbid myself from doing math research starting tomorrow.,https://x.com/yuuki26/status/1952441695980683710
+2025-08-05T03:50:55+09:00,because i planned to clean my house today but couldn't,https://x.com/yuuki26/status/1952442142082703410
+2025-08-05T13:51:15+09:00,woke up 😊,https://x.com/yuuki26/status/1952593217943216245
+2025-08-05T14:58:48+09:00,"ways to make money for nothing
 too lazy to try myself, so i'm sharing it:
 
 first, get a job that pays $10/month. do that for 10 companies, totaling $100/month.
 
 tell them any salary is fine as long as you don't do anything.",https://x.com/yuuki26/status/1952610220477182436
-2025-08-05 15:20:09,"that makes your income $1,200/year. then live in a country where the average income is $500/year. that's basically the same as making $100,000.",https://x.com/yuuki26/status/1952615592818565385
-2025-08-05 15:43:50,"another option: sell stuff on Mercari etc. and have your parents handle the shipping.
+2025-08-05T15:20:09+09:00,"that makes your income $1,200/year. then live in a country where the average income is $500/year. that's basically the same as making $100,000.",https://x.com/yuuki26/status/1952615592818565385
+2025-08-05T15:43:50+09:00,"another option: sell stuff on Mercari etc. and have your parents handle the shipping.
 i made ¥100,000 (~$1,000) selling my phone, ipad, and macbook.",https://x.com/yuuki26/status/1952621550315700601
-2025-08-05 17:46:22,"if you have a disability certificate, companies might hire you to meet their legal disability employment quota. could earn $10k/mo.",https://x.com/yuuki26/status/1952652389904724037
-2025-08-05 21:57:21,slept a total of 10.5 hours today,https://x.com/yuuki26/status/1952715548413837816
-2025-08-06 01:16:53,"tidied up the cardboard boxes and plastic bottles.
+2025-08-05T17:46:22+09:00,"if you have a disability certificate, companies might hire you to meet their legal disability employment quota. could earn $10k/mo.",https://x.com/yuuki26/status/1952652389904724037
+2025-08-05T21:57:21+09:00,slept a total of 10.5 hours today,https://x.com/yuuki26/status/1952715548413837816
+2025-08-06T01:16:53+09:00,"tidied up the cardboard boxes and plastic bottles.
 went pretty smoothly.",https://x.com/yuuki26/status/1952765764739420577
-2025-08-06 04:36:38,"i put sticky sheets under all windows and the front door.
+2025-08-06T04:36:38+09:00,"i put sticky sheets under all windows and the front door.
 no bugs in my room since.",https://x.com/yuuki26/status/1952816032638267612
-2025-08-06 18:56:50,"philosopher Nikolai Fyodorov (1829-1903) seems to have advocated not only immortality, but also the resurrection of everyone who has ever died (?)",https://x.com/yuuki26/status/1953032511254040816
-2025-08-06 19:15:18,"i thought it'd be fine as long as i didn't die.
+2025-08-06T18:56:50+09:00,"philosopher Nikolai Fyodorov (1829-1903) seems to have advocated not only immortality, but also the resurrection of everyone who has ever died (?)",https://x.com/yuuki26/status/1953032511254040816
+2025-08-06T19:15:18+09:00,"i thought it'd be fine as long as i didn't die.
 but when i invent immortality, idiots might tag along.
 don't steal my immortality 😡
 
 my 100 year old classmates could become immortal nuisances too. what a downside.",https://x.com/yuuki26/status/1953037154688422128
-2025-08-07 00:38:25,"life is meaningless if you don't upload to youtube. no matter how much you study, if you die tomorrow, nothing's left. you gotta share",https://x.com/yuuki26/status/1953118472734486783
-2025-08-07 00:45:22,"when an old man says he studied hard in his youth, but without proof, who can confirm it? better upload a timelapse",https://x.com/yuuki26/status/1953120222086344955
-2025-08-07 02:35:14,🎂,https://x.com/yuuki26/status/1953147870799855865
-2025-08-07 04:04:08,"@no_tl
+2025-08-07T00:38:25+09:00,"life is meaningless if you don't upload to youtube. no matter how much you study, if you die tomorrow, nothing's left. you gotta share",https://x.com/yuuki26/status/1953118472734486783
+2025-08-07T00:45:22+09:00,"when an old man says he studied hard in his youth, but without proof, who can confirm it? better upload a timelapse",https://x.com/yuuki26/status/1953120222086344955
+2025-08-07T02:35:14+09:00,🎂,https://x.com/yuuki26/status/1953147870799855865
+2025-08-07T04:04:08+09:00,"@no_tl
 moved to Genshin Impact low level runs
 https://wikinder.org/Genshin-Impact-low-level-runs https://twitter.com/yuuki26/status/1937789005778800664",https://x.com/yuuki26/status/1953170243834249338
-2025-08-07 15:13:45,grass cutting bath,https://x.com/yuuki26/status/1953338756045394081
-2025-08-08 04:04:52,"Between a ""famous shrine"" and ""an old stone in the mountains,"" the latter feels more like a god to me.",https://x.com/yuuki26/status/1953532812956443057
-2025-08-08 04:24:00,Only true believers go to see roadside shrines. No one can go to places that anyone can go to,https://x.com/yuuki26/status/1953537630496342239
-2025-08-08 19:49:03,god's here. shrines with offering boxes or fortune slips are fake. perfect distractions for fools https://x.com/yuuki26/status/1953770426166841634/photo/1,https://x.com/yuuki26/status/1953770426166841634
-2025-08-08 21:14:51,https://x.com/yuuki26/status/1953792020280954997/photo/1,https://x.com/yuuki26/status/1953792020280954997
-2025-08-08 21:27:15,"currently on a trip in Iwate prefecture, Japan
+2025-08-07T15:13:45+09:00,grass cutting bath,https://x.com/yuuki26/status/1953338756045394081
+2025-08-08T04:04:52+09:00,"Between a ""famous shrine"" and ""an old stone in the mountains,"" the latter feels more like a god to me.",https://x.com/yuuki26/status/1953532812956443057
+2025-08-08T04:24:00+09:00,Only true believers go to see roadside shrines. No one can go to places that anyone can go to,https://x.com/yuuki26/status/1953537630496342239
+2025-08-08T19:49:03+09:00,god's here. shrines with offering boxes or fortune slips are fake. perfect distractions for fools https://x.com/yuuki26/status/1953770426166841634/photo/1,https://x.com/yuuki26/status/1953770426166841634
+2025-08-08T21:14:51+09:00,https://x.com/yuuki26/status/1953792020280954997/photo/1,https://x.com/yuuki26/status/1953792020280954997
+2025-08-08T21:27:15+09:00,"currently on a trip in Iwate prefecture, Japan
 dinner included tuna sashimi and grilled eel https://x.com/yuuki26/status/1953795140171997270/photo/1",https://x.com/yuuki26/status/1953795140171997270
-2025-08-09 22:56:34,got 12 hours of sleep 😸,https://x.com/yuuki26/status/1954180004088045580
-2025-08-10 04:24:33,"Dad, tricked by yuuki, taken to a zashiki warashi shrine, nearly crossed the Sanzu River https://x.com/yuuki26/status/1954262542324490700/video/1",https://x.com/yuuki26/status/1954262542324490700
-2025-08-10 14:54:27,spent all day doing nothing head empty lying in bed,https://x.com/yuuki26/status/1954421064215273884
-2025-08-10 17:12:38,"Life is short. A 25 year old will be 40 in 10 years.
+2025-08-09T22:56:34+09:00,got 12 hours of sleep 😸,https://x.com/yuuki26/status/1954180004088045580
+2025-08-10T04:24:33+09:00,"Dad, tricked by yuuki, taken to a zashiki warashi shrine, nearly crossed the Sanzu River https://x.com/yuuki26/status/1954262542324490700/video/1",https://x.com/yuuki26/status/1954262542324490700
+2025-08-10T14:54:27+09:00,spent all day doing nothing head empty lying in bed,https://x.com/yuuki26/status/1954421064215273884
+2025-08-10T17:12:38+09:00,"Life is short. A 25 year old will be 40 in 10 years.
 A 55 year old will be 70.
 
 Conclusion: A 100 year old brat is no different from an elementary schooler. This was the truth.",https://x.com/yuuki26/status/1954455839026131054
-2025-08-10 17:45:02,"summer vacation research project¹
+2025-08-10T17:45:02+09:00,"summer vacation research project¹
 • identify insect species from their sounds
 • estimate the distance of fireworks from their sounds
 i'd like you to do this
 
 ¹ a common summer homework in japanese elementary schools",https://x.com/yuuki26/status/1954463990010069102
-2025-08-12 15:09:50,haven't told anyone but i'm at my parents' place in my hometown for summer break. keeping my location secret,https://x.com/yuuki26/status/1955149708407586996
-2025-08-12 15:45:40,"was bedridden for 3 days, but starting small research today hmm",https://x.com/yuuki26/status/1955158729239708085
-2025-08-12 20:42:48,the dog told me he's going to walk mom,https://x.com/yuuki26/status/1955233505329238215
-2025-08-12 22:09:45,alright let's get started,https://x.com/yuuki26/status/1955255386560229641
-2025-08-13 02:20:58,"Sleeping With Eye Mask
+2025-08-12T15:09:50+09:00,haven't told anyone but i'm at my parents' place in my hometown for summer break. keeping my location secret,https://x.com/yuuki26/status/1955149708407586996
+2025-08-12T15:45:40+09:00,"was bedridden for 3 days, but starting small research today hmm",https://x.com/yuuki26/status/1955158729239708085
+2025-08-12T20:42:48+09:00,the dog told me he's going to walk mom,https://x.com/yuuki26/status/1955233505329238215
+2025-08-12T22:09:45+09:00,alright let's get started,https://x.com/yuuki26/status/1955255386560229641
+2025-08-13T02:20:58+09:00,"Sleeping With Eye Mask
 
 i uploaded a video about somnology with zero research. english dub coming soon https://twitter.com/yuuki170/status/1955315172068773991",https://x.com/yuuki26/status/1955318605567987994
-2025-08-13 12:53:43,woke up early. what do you think? i guess no evidence is okay. researching somnolgoy takes a month.,https://x.com/yuuki26/status/1955477844009595343
-2025-08-13 13:51:04,"i replace my videos when there are updates, so it's okay for version 1",https://x.com/yuuki26/status/1955492277817581965
-2025-08-13 14:14:30,"• does an eye mask help you fall asleep, deepen sleep, and make napping easier? is it good when reversing day-night?
+2025-08-13T12:53:43+09:00,woke up early. what do you think? i guess no evidence is okay. researching somnolgoy takes a month.,https://x.com/yuuki26/status/1955477844009595343
+2025-08-13T13:51:04+09:00,"i replace my videos when there are updates, so it's okay for version 1",https://x.com/yuuki26/status/1955492277817581965
+2025-08-13T14:14:30+09:00,"• does an eye mask help you fall asleep, deepen sleep, and make napping easier? is it good when reversing day-night?
 • does it cause eye pressure or forehead wrinkles?
 • does sunrise make sleep lighter?
 • should you sleep with curtains closed?",https://x.com/yuuki26/status/1955498173541011725
-2025-08-13 16:01:59,">when reversing day/night, to prevent “depression,” sleep with curtains open and wear an eye mask
+2025-08-13T16:01:59+09:00,">when reversing day/night, to prevent “depression,” sleep with curtains open and wear an eye mask
 
 AIs strongly disagree: sleep with curtains *closed* and use a light therapy lamp instead.",https://x.com/yuuki26/status/1955525223639289895
-2025-08-13 16:15:53,maybe i should fix that part yeah,https://x.com/yuuki26/status/1955528719914663989
-2025-08-13 18:17:05,"slept 1 hour, total 10",https://x.com/yuuki26/status/1955559222260720067
-2025-08-15 05:02:46,"Sleeping With Eye Mask, Take 2
+2025-08-13T16:15:53+09:00,maybe i should fix that part yeah,https://x.com/yuuki26/status/1955528719914663989
+2025-08-13T18:17:05+09:00,"slept 1 hour, total 10",https://x.com/yuuki26/status/1955559222260720067
+2025-08-15T05:02:46+09:00,"Sleeping With Eye Mask, Take 2
 i did zero research.
 
 uploaded a revised japanese video before the english dub https://twitter.com/yuuki170/status/1956080724664295837",https://x.com/yuuki26/status/1956084100378583147
-2025-08-15 12:29:41,woke up. 6 hrs,https://x.com/yuuki26/status/1956196571021705225
-2025-08-15 12:33:35,https://x.com/yuuki26/status/1956197553424490652/video/1,https://x.com/yuuki26/status/1956197553424490652
-2025-08-15 12:43:38,• estimate the time of the previous visit based on the remaining length of the incense stick https://twitter.com/yuuki26/status/1954463990010069102,https://x.com/yuuki26/status/1956200081386037751
-2025-08-15 14:44:15,"my dad (64) had stage 1 colon cancer
+2025-08-15T12:29:41+09:00,woke up. 6 hrs,https://x.com/yuuki26/status/1956196571021705225
+2025-08-15T12:33:35+09:00,https://x.com/yuuki26/status/1956197553424490652/video/1,https://x.com/yuuki26/status/1956197553424490652
+2025-08-15T12:43:38+09:00,• estimate the time of the previous visit based on the remaining length of the incense stick https://twitter.com/yuuki26/status/1954463990010069102,https://x.com/yuuki26/status/1956200081386037751
+2025-08-15T14:44:15+09:00,"my dad (64) had stage 1 colon cancer
 so my mom bought this firework
 
 Popping Poop https://x.com/yuuki26/status/1956230434175554023/photo/1",https://x.com/yuuki26/status/1956230434175554023
-2025-08-15 14:45:20,https://x.com/yuuki26/status/1956230706272809398/video/1,https://x.com/yuuki26/status/1956230706272809398
-2025-08-15 14:58:29,https://x.com/yuuki26/status/1956234016413377018/photo/1,https://x.com/yuuki26/status/1956234016413377018
-2025-08-16 04:04:54,"Sleeping With Eye Mask
+2025-08-15T14:45:20+09:00,https://x.com/yuuki26/status/1956230706272809398/video/1,https://x.com/yuuki26/status/1956230706272809398
+2025-08-15T14:58:29+09:00,https://x.com/yuuki26/status/1956234016413377018/photo/1,https://x.com/yuuki26/status/1956234016413377018
+2025-08-16T04:04:54+09:00,"Sleeping With Eye Mask
 there's absolutely no evidence in this video.
 #somnology #yuukiyoutube
 
 https://youtu.be/NoP6FTtPfbE https://x.com/yuuki26/status/1956431925926887499/video/1",https://x.com/yuuki26/status/1956431925926887499
-2025-08-16 14:40:51,toasted lunch pack sandwich https://x.com/yuuki26/status/1956591967736840683/photo/1,https://x.com/yuuki26/status/1956591967736840683
-2025-08-16 16:30:38,fixed the subtitles on youtube.,https://x.com/yuuki26/status/1956619594090565675
-2025-08-16 16:43:55,"to dub in english, i use the YouTube Dubbing chrome extension and screen record on macos. stopped using vozo, vidnoz, and rask ai.",https://x.com/yuuki26/status/1956622936476926388
-2025-08-16 17:10:47,"• should we have a regular sleep schedule?
+2025-08-16T14:40:51+09:00,toasted lunch pack sandwich https://x.com/yuuki26/status/1956591967736840683/photo/1,https://x.com/yuuki26/status/1956591967736840683
+2025-08-16T16:30:38+09:00,fixed the subtitles on youtube.,https://x.com/yuuki26/status/1956619594090565675
+2025-08-16T16:43:55+09:00,"to dub in english, i use the YouTube Dubbing chrome extension and screen record on macos. stopped using vozo, vidnoz, and rask ai.",https://x.com/yuuki26/status/1956622936476926388
+2025-08-16T17:10:47+09:00,"• should we have a regular sleep schedule?
 • many people with depression, bipolar disorder, etc., take sleeping pills every night https://twitter.com/yuuki26/status/1955498173541011725",https://x.com/yuuki26/status/1956629701679563208
-2025-08-16 18:12:45,"in my view, eye masks are a non-pharmacological, low-invasive, and low-cost intervention far better than blackout curtains. you only need one, even for two windows. they're portable. should be given to every citizen.",https://x.com/yuuki26/status/1956645295317479686
-2025-08-16 18:21:33,"Drawbacks include skin irritation, allergies, effects on the eyes, hygiene issues, suffocation, and strangulation",https://x.com/yuuki26/status/1956647507598971012
-2025-08-16 18:30:19,"it takes a month to research and five years to digest that knowledge. showing evidence is impossible.
+2025-08-16T18:12:45+09:00,"in my view, eye masks are a non-pharmacological, low-invasive, and low-cost intervention far better than blackout curtains. you only need one, even for two windows. they're portable. should be given to every citizen.",https://x.com/yuuki26/status/1956645295317479686
+2025-08-16T18:21:33+09:00,"Drawbacks include skin irritation, allergies, effects on the eyes, hygiene issues, suffocation, and strangulation",https://x.com/yuuki26/status/1956647507598971012
+2025-08-16T18:30:19+09:00,"it takes a month to research and five years to digest that knowledge. showing evidence is impossible.
 
 *somnology https://twitter.com/yuuki26/status/1955477844009595343",https://x.com/yuuki26/status/1956649713098543520
-2025-08-16 18:40:12,i'm using five AIs + OpenEvidence,https://x.com/yuuki26/status/1956652200379273226
-2025-08-16 20:02:38,i learned from a middle schooler friend with depression 6 years ago that some people take sleeping pills every day.,https://x.com/yuuki26/status/1956672945985651039
-2025-08-16 20:38:31,one friend with bipolar disorder said they don't take them.,https://x.com/yuuki26/status/1956681976359838188
-2025-08-16 22:24:01,"they used to take them, they said",https://x.com/yuuki26/status/1956708525880868876
-2025-08-17 00:49:56,"once upon a time
+2025-08-16T18:40:12+09:00,i'm using five AIs + OpenEvidence,https://x.com/yuuki26/status/1956652200379273226
+2025-08-16T20:02:38+09:00,i learned from a middle schooler friend with depression 6 years ago that some people take sleeping pills every day.,https://x.com/yuuki26/status/1956672945985651039
+2025-08-16T20:38:31+09:00,one friend with bipolar disorder said they don't take them.,https://x.com/yuuki26/status/1956681976359838188
+2025-08-16T22:24:01+09:00,"they used to take them, they said",https://x.com/yuuki26/status/1956708525880868876
+2025-08-17T00:49:56+09:00,"once upon a time
 there was bear, monkey, and woof https://x.com/yuuki26/status/1956745249386004747/photo/1",https://x.com/yuuki26/status/1956745249386004747
-2025-08-17 01:29:49,"A rare Korean gummy
+2025-08-17T01:29:49+09:00,"A rare Korean gummy
 it was actually candy
 with a gummy inside
 #tanghulu https://x.com/yuuki26/status/1956755287211118692/photo/1",https://x.com/yuuki26/status/1956755287211118692
-2025-08-17 02:11:33,"human bodies feel unfair. in yaoi, tops rarely bottom.
+2025-08-17T02:11:33+09:00,"human bodies feel unfair. in yaoi, tops rarely bottom.
 
 in hetero relationships, women are forced passive, men dominant. why give up on women having d*cks?",https://x.com/yuuki26/status/1956765787303166311
-2025-08-17 14:39:36,"recently found deepwiki.
+2025-08-17T14:39:36+09:00,"recently found deepwiki.
 a github explainer ai.
 
 our github content auto-generates a summary site, refreshed weekly
 https://deepwiki.com/wikinder/wikinder",https://x.com/yuuki26/status/1956954041482698844
-2025-08-17 21:02:41,"Life can't go wrong
+2025-08-17T21:02:41+09:00,"Life can't go wrong
 #descriptivism #flatearth https://x.com/yuuki26/status/1957050445157060812/video/1",https://x.com/yuuki26/status/1957050445157060812
-2025-08-17 22:04:41,"Went to a fancy Japanese restaurant. the family restaurant was better.
+2025-08-17T22:04:41+09:00,"Went to a fancy Japanese restaurant. the family restaurant was better.
 the kaisendon¹ had vinegared rice.
 
 ¹ raw fish (sashimi) rice bowl
 https://www.instagram.com/p/DNdMv6SzUu6/ https://x.com/yuuki26/status/1957066050664620359/photo/1",https://x.com/yuuki26/status/1957066050664620359
-2025-08-17 23:32:42,"pronouns: he/they
+2025-08-17T23:32:42+09:00,"pronouns: he/they
 age: 31
 location: japan
 height: 163 cm (5'4)
@@ -206,191 +206,191 @@ income: 0
 occupation: unemployed
 hobbies: programming, math, shogi (japanese chess)
 #moothunt #langtwt #studytwt https://twitter.com/yuuki26/status/1923403995760009714",https://x.com/yuuki26/status/1957088199219798177
-2025-08-18 01:11:08,"Hierarchy of evidence.
+2025-08-18T01:11:08+09:00,"Hierarchy of evidence.
 ""Expert opinion"" is considered the weakest, but i'd argue people can only judge things based on it—a paradox. https://x.com/yuuki26/status/1957112972297290069/photo/1",https://x.com/yuuki26/status/1957112972297290069
-2025-08-18 01:21:50,"Afaik this diagram has critics. it's not meaningless just bc it's not an RCT. in nutrition, double blind studies are hard. participants can tell what they're eating.",https://x.com/yuuki26/status/1957115664814211090
-2025-08-18 01:51:38,Argument from authority (ad verecundiam) is the only way humans gain knowledge.,https://x.com/yuuki26/status/1957123163080290780
-2025-08-18 12:27:48,woke,https://x.com/yuuki26/status/1957283260716716360
-2025-08-18 13:13:22,lately i've been watching videos of high schoolers (18). i used to prefer 20-something high schoolers and skipped 18 year olds.,https://x.com/yuuki26/status/1957294727331525002
-2025-08-18 17:50:50,"Went to the Dipper Dan crepe shop.
+2025-08-18T01:21:50+09:00,"Afaik this diagram has critics. it's not meaningless just bc it's not an RCT. in nutrition, double blind studies are hard. participants can tell what they're eating.",https://x.com/yuuki26/status/1957115664814211090
+2025-08-18T01:51:38+09:00,Argument from authority (ad verecundiam) is the only way humans gain knowledge.,https://x.com/yuuki26/status/1957123163080290780
+2025-08-18T12:27:48+09:00,woke,https://x.com/yuuki26/status/1957283260716716360
+2025-08-18T13:13:22+09:00,lately i've been watching videos of high schoolers (18). i used to prefer 20-something high schoolers and skipped 18 year olds.,https://x.com/yuuki26/status/1957294727331525002
+2025-08-18T17:50:50+09:00,"Went to the Dipper Dan crepe shop.
 saw a friend's post, thought it was only in Tokyo, but found one in my local food court.
 #dipperdan https://x.com/yuuki26/status/1957364554733625657/photo/1",https://x.com/yuuki26/status/1957364554733625657
-2025-08-18 18:24:00,"i watch videos of high schoolers (18+) about 60% of the time.
+2025-08-18T18:24:00+09:00,"i watch videos of high schoolers (18+) about 60% of the time.
 40% are from women my age or older.",https://x.com/yuuki26/status/1957372901721538869
-2025-08-18 18:49:24,i plan to make my youtube channel a hall of knowledge.,https://x.com/yuuki26/status/1957379291282350133
-2025-08-18 19:02:55,"targeting a middle school girl who's not attending school, sleeps 3 hours a day, and is making discord bots.",https://x.com/yuuki26/status/1957382696092438653
-2025-08-18 19:50:02,"most people probably haven't heard of the dhivehi language.
+2025-08-18T18:49:24+09:00,i plan to make my youtube channel a hall of knowledge.,https://x.com/yuuki26/status/1957379291282350133
+2025-08-18T19:02:55+09:00,"targeting a middle school girl who's not attending school, sleeps 3 hours a day, and is making discord bots.",https://x.com/yuuki26/status/1957382696092438653
+2025-08-18T19:50:02+09:00,"most people probably haven't heard of the dhivehi language.
 we don't even know commonly spoken languages",https://x.com/yuuki26/status/1957394553431879709
-2025-08-18 23:51:36,We Are Ignorant and Incompetent https://x.com/yuuki26/status/1957455345544233069/video/1,https://x.com/yuuki26/status/1957455345544233069
-2025-08-19 02:05:50,"SO DAMN GOOD!!! BEST!!! But she's 21 now, since she was 18 three years ago",https://x.com/yuuki26/status/1957489123880550878
-2025-08-19 03:19:16,Finally got into bed. I don't have a moment to relax with media appearances every day.,https://x.com/yuuki26/status/1957507604315275666
-2025-08-19 15:21:21,"just woke up. still think i'm pretty damn handsome. looks don't matter, tho. you should try snapping one
+2025-08-18T23:51:36+09:00,We Are Ignorant and Incompetent https://x.com/yuuki26/status/1957455345544233069/video/1,https://x.com/yuuki26/status/1957455345544233069
+2025-08-19T02:05:50+09:00,"SO DAMN GOOD!!! BEST!!! But she's 21 now, since she was 18 three years ago",https://x.com/yuuki26/status/1957489123880550878
+2025-08-19T03:19:16+09:00,Finally got into bed. I don't have a moment to relax with media appearances every day.,https://x.com/yuuki26/status/1957507604315275666
+2025-08-19T15:21:21+09:00,"just woke up. still think i'm pretty damn handsome. looks don't matter, tho. you should try snapping one
 #promotwt #moothunt https://x.com/yuuki26/status/1957689323286884526/photo/1",https://x.com/yuuki26/status/1957689323286884526
-2025-08-20 04:55:15,"What one thing would you take to a desert island?
+2025-08-20T04:55:15+09:00,"What one thing would you take to a desert island?
 #philosophy #yuukiyoutube
 
 https://youtu.be/BEuWesIJ53M https://x.com/yuuki26/status/1957894146301313088/video/1",https://x.com/yuuki26/status/1957894146301313088
-2025-08-20 15:38:26,">The potato is highly fertile and can grow anywhere
+2025-08-20T15:38:26+09:00,">The potato is highly fertile and can grow anywhere
 
 i should've said ""highly resilient."" i was confused.",https://x.com/yuuki26/status/1958056008539894044
-2025-08-20 16:29:23,">The potato was the main factor that supported the population explosion. There might also be something called the Haber-Bosch process
+2025-08-20T16:29:23+09:00,">The potato was the main factor that supported the population explosion. There might also be something called the Haber-Bosch process
 
 it was the main factor of Europe's population ""growth"" from 1750 to 1850. the ""explosion"" in 1950 was due to the HB process.",https://x.com/yuuki26/status/1958068831210881047
-2025-08-20 16:29:42,"i said that with this in mind, but it might've been misunderstood.",https://x.com/yuuki26/status/1958068910210838652
-2025-08-20 18:21:08,"bought shampoo. ¥4,000 (~$40). https://x.com/yuuki26/status/1958096955004932239/photo/1",https://x.com/yuuki26/status/1958096955004932239
-2025-08-21 02:11:01,"Why Japanese Women With Disabilities Matter
+2025-08-20T16:29:42+09:00,"i said that with this in mind, but it might've been misunderstood.",https://x.com/yuuki26/status/1958068910210838652
+2025-08-20T18:21:08+09:00,"bought shampoo. ¥4,000 (~$40). https://x.com/yuuki26/status/1958096955004932239/photo/1",https://x.com/yuuki26/status/1958096955004932239
+2025-08-21T02:11:01+09:00,"Why Japanese Women With Disabilities Matter
 #langtwt #shedtwt https://x.com/yuuki26/status/1958215204652867635/video/1",https://x.com/yuuki26/status/1958215204652867635
-2025-08-21 02:35:39,i'm like a talking nonprofit,https://x.com/yuuki26/status/1958221404278493593
-2025-08-21 02:41:17,"this applies to people of all countries and all genders ofc, including Maldivians who speak Dhivehi.",https://x.com/yuuki26/status/1958222824033669280
-2025-08-21 11:57:49,"Could a foldable phone substitute for a computer, like on the train?
+2025-08-21T02:35:39+09:00,i'm like a talking nonprofit,https://x.com/yuuki26/status/1958221404278493593
+2025-08-21T02:41:17+09:00,"this applies to people of all countries and all genders ofc, including Maldivians who speak Dhivehi.",https://x.com/yuuki26/status/1958222824033669280
+2025-08-21T11:57:49+09:00,"Could a foldable phone substitute for a computer, like on the train?
 But maybe reading ebooks is the best we can do outside
 >Pixel 10 Pro Fold",https://x.com/yuuki26/status/1958362878789947730
-2025-08-21 12:56:28,"i think a pad is basically a diaper.
+2025-08-21T12:56:28+09:00,"i think a pad is basically a diaper.
 you wear it between your legs.
 changing it morning, noon, and night (what kind of hallucination is that?! 🤣)",https://x.com/yuuki26/status/1958377637883130346
-2025-08-21 13:21:45,"it's actually stuck to the underwear. hard to imagine since it feels like it'd leak.
+2025-08-21T13:21:45+09:00,"it's actually stuck to the underwear. hard to imagine since it feels like it'd leak.
 seems like you have to change it every time you go to the bathroom.",https://x.com/yuuki26/status/1958383999505576010
-2025-08-21 23:10:34,"Last year, I went on a date with the middle school girl who lived abroad.
+2025-08-21T23:10:34+09:00,"Last year, I went on a date with the middle school girl who lived abroad.
 Once-in-a-lifetime.
 
 ""Geo Hypostasis,"" she said.
 What?! Can we beat that?! I thought.
 
 I was weak, clueless, and we lost. She didn't protect me. She might've said, ""Guess we'll try the water spirit""",https://x.com/yuuki26/status/1958532183087259966
-2025-08-22 00:14:21,"I died, and while I was healing at the statue, she beat it.
+2025-08-22T00:14:21+09:00,"I died, and while I was healing at the statue, she beat it.
 I said, ""Well done,"" ""Good job.""
 She said, ""Don't die, dumbass.""
 That dumbass turned into dumba**, and she snapped, ""WTF?"" Scary.",https://x.com/yuuki26/status/1958548234730627470
-2025-08-22 00:41:53,"She actually still lives abroad.¹
+2025-08-22T00:41:53+09:00,"She actually still lives abroad.¹
 i asked for her x acc and she replied ""if it's not there we don't have it."" no contact for a year now
 
 ¹ born in Japan, raised abroad, with Japanese parents",https://x.com/yuuki26/status/1958555162907144321
-2025-08-22 23:47:22,"Eat Fruit With Skin On
+2025-08-22T23:47:22+09:00,"Eat Fruit With Skin On
 ⚠️ Mango skin may cause allergies.
 #collegetwt #yuukiyoutube
 
 https://youtu.be/nIH7EhmQdhc https://x.com/yuuki26/status/1958903829606670462/video/1",https://x.com/yuuki26/status/1958903829606670462
-2025-08-23 00:28:02,auto dubbing doesn't seem to make sense. turn on subtitles. i've corrected them as much as possible,https://x.com/yuuki26/status/1958914064127611006
-2025-08-23 01:05:30,"Went to the National Craft Beer Festival in Ichinoseki.
+2025-08-23T00:28:02+09:00,auto dubbing doesn't seem to make sense. turn on subtitles. i've corrected them as much as possible,https://x.com/yuuki26/status/1958914064127611006
+2025-08-23T01:05:30+09:00,"Went to the National Craft Beer Festival in Ichinoseki.
 
 Rapunzel's Kids' Cocktail
 https://www.instagram.com/p/DNqE9s-y0Z2/ https://x.com/yuuki26/status/1958923492390260954/photo/1",https://x.com/yuuki26/status/1958923492390260954
-2025-08-23 02:27:24,"looking for multiple wives
+2025-08-23T02:27:24+09:00,"looking for multiple wives
 #moothunt #promotwt #langtwt https://twitter.com/yuuki26/status/1957088199219798177",https://x.com/yuuki26/status/1958944105847038104
-2025-08-23 02:43:14,">In autumn, I feel happy when I buy a box of persimmons and eat one every morning
+2025-08-23T02:43:14+09:00,">In autumn, I feel happy when I buy a box of persimmons and eat one every morning
 
 my middle schooler fan will take this seriously and do the same.",https://x.com/yuuki26/status/1958948088766165035
-2025-08-23 13:55:12,Summer is the season of youth and love. i realized that yesterday. thought it was the season for sleeping all day and emptying head,https://x.com/yuuki26/status/1959117195343958202
-2025-08-24 14:25:33,slept 11.5 hours,https://x.com/yuuki26/status/1959487221683151082
-2025-08-24 16:06:28,"I'm looking for my first ever English-speaking DM buddy (i.e., friend).
+2025-08-23T13:55:12+09:00,Summer is the season of youth and love. i realized that yesterday. thought it was the season for sleeping all day and emptying head,https://x.com/yuuki26/status/1959117195343958202
+2025-08-24T14:25:33+09:00,slept 11.5 hours,https://x.com/yuuki26/status/1959487221683151082
+2025-08-24T16:06:28+09:00,"I'm looking for my first ever English-speaking DM buddy (i.e., friend).
 This is the one and only chance for you 🫵 to be that person.
 
 (I believe none of my followers except you have seen any of my posts.)
 #moothunt #promotwt #studytwt #langtwt",https://x.com/yuuki26/status/1959512618781004102
-2025-08-24 16:09:35,"4 years on X, got 0 friends.",https://x.com/yuuki26/status/1959513399500386376
-2025-08-24 21:30:45,No one has appeared yet. https://twitter.com/yuuki26/status/1959512618781004102,https://x.com/yuuki26/status/1959594223440945274
-2025-08-24 21:30:56,You 🫵,https://x.com/yuuki26/status/1959594270996021716
-2025-08-25 00:01:59,"yesterday, a woman (18) asked me for ***.
+2025-08-24T16:09:35+09:00,"4 years on X, got 0 friends.",https://x.com/yuuki26/status/1959513399500386376
+2025-08-24T21:30:45+09:00,No one has appeared yet. https://twitter.com/yuuki26/status/1959512618781004102,https://x.com/yuuki26/status/1959594223440945274
+2025-08-24T21:30:56+09:00,You 🫵,https://x.com/yuuki26/status/1959594270996021716
+2025-08-25T00:01:59+09:00,"yesterday, a woman (18) asked me for ***.
 she wasn't a v*rgin so it's impossible.
 i'd refuse even if she was, tho",https://x.com/yuuki26/status/1959632286434918669
-2025-08-25 23:54:46,"Syabu-yo, an all-you-can-eat shabu-shabu chain.
+2025-08-25T23:54:46+09:00,"Syabu-yo, an all-you-can-eat shabu-shabu chain.
 a family restaurant with an induction cooktop. cramped. low quality. maybe the cheapest course is best.
 
 remind others not to put their chopsticks in the pot (indirect kiss).
 https://www.instagram.com/p/DNx1Da_ZOQ4/ https://x.com/yuuki26/status/1959992856216817910/photo/1",https://x.com/yuuki26/status/1959992856216817910
-2025-08-26 02:18:07,"a high schooler friend nearby told me to get rid of my beard shadow (actually an online friend in a nearby prefecture).
+2025-08-26T02:18:07+09:00,"a high schooler friend nearby told me to get rid of my beard shadow (actually an online friend in a nearby prefecture).
 
 never thought of using this for that https://x.com/yuuki26/status/1960028930083049955/photo/1",https://x.com/yuuki26/status/1960028930083049955
-2025-08-26 02:47:32,"she mentioned primer, concealer, and lip balm.
+2025-08-26T02:47:32+09:00,"she mentioned primer, concealer, and lip balm.
 didn't name this product.
 but this series has a lip balm too. think i got it.",https://x.com/yuuki26/status/1960036335382565009
-2025-08-26 14:35:42,"she went through elementary, middle, and high school.
+2025-08-26T14:35:42+09:00,"she went through elementary, middle, and high school.
 not on x, only has a priv ig acc. super cute and has lots of bfs.",https://x.com/yuuki26/status/1960214550860480736
-2025-08-26 15:51:11,woke up after 9 hours of sleep. sitting on the bed. just moved to the chair.,https://x.com/yuuki26/status/1960233545080684973
-2025-08-26 15:58:00,this right now. https://x.com/yuuki26/status/1960235261490569714/photo/1,https://x.com/yuuki26/status/1960235261490569714
-2025-08-27 00:15:40,"i distinguish between ""virtual"" and ""real.""
+2025-08-26T15:51:11+09:00,woke up after 9 hours of sleep. sitting on the bed. just moved to the chair.,https://x.com/yuuki26/status/1960233545080684973
+2025-08-26T15:58:00+09:00,this right now. https://x.com/yuuki26/status/1960235261490569714/photo/1,https://x.com/yuuki26/status/1960235261490569714
+2025-08-27T00:15:40+09:00,"i distinguish between ""virtual"" and ""real.""
 virtual is anything you can get without leaving your room.
 not only h*ntai, but also every p*rn video is virtual.",https://x.com/yuuki26/status/1960360504020320746
-2025-08-27 00:31:38,"my closest romantic experience in real life:
+2025-08-27T00:31:38+09:00,"my closest romantic experience in real life:
 
 none",https://x.com/yuuki26/status/1960364523602219166
-2025-08-27 01:07:19,"never met a serious, adult virgin woman.
+2025-08-27T01:07:19+09:00,"never met a serious, adult virgin woman.
 minors don't stay until 18.
 virgin peers block me quickly (so they're not serious)",https://x.com/yuuki26/status/1960373501040153070
-2025-08-27 01:29:29,"looking for an english-speaking dm buddy
+2025-08-27T01:29:29+09:00,"looking for an english-speaking dm buddy
 #moothunt #promotwt #studytwt #langtwt https://twitter.com/yuuki26/status/1923403995760009714",https://x.com/yuuki26/status/1960379082291413420
-2025-08-27 02:05:05,just checked my dm settings wondering if i had done something wrong but they seem correct,https://x.com/yuuki26/status/1960388038778827247
-2025-08-27 02:18:54,"i once dmed hundreds of my ex-mutual followers ""hi can we be friends.""
+2025-08-27T02:05:05+09:00,just checked my dm settings wondering if i had done something wrong but they seem correct,https://x.com/yuuki26/status/1960388038778827247
+2025-08-27T02:18:54+09:00,"i once dmed hundreds of my ex-mutual followers ""hi can we be friends.""
 most ignored or blocked me.
 five remain, but none of them ever dm me first.",https://x.com/yuuki26/status/1960391514758025722
-2025-08-27 02:25:34,"yesterday i posted in the language cafe discord server and immediately left, but that didn't seem to work.",https://x.com/yuuki26/status/1960393194278994282
-2025-08-27 02:32:35,"i think making friends from other countries is the best study we can do on #studytwt.
+2025-08-27T02:25:34+09:00,"yesterday i posted in the language cafe discord server and immediately left, but that didn't seem to work.",https://x.com/yuuki26/status/1960393194278994282
+2025-08-27T02:32:35+09:00,"i think making friends from other countries is the best study we can do on #studytwt.
 
 unfortunately, not a single person has agreed with me so far.",https://x.com/yuuki26/status/1960394958759670247
-2025-08-27 03:56:11,"my type in real life
+2025-08-27T03:56:11+09:00,"my type in real life
 i'd fall for any woman i meet in a second.
 i've never had anyone recognize i exist",https://x.com/yuuki26/status/1960416000177803554
-2025-08-27 04:24:39,i like people who don't bully,https://x.com/yuuki26/status/1960423162077761824
-2025-08-27 06:14:53,"i think i like missionary position.
+2025-08-27T04:24:39+09:00,i like people who don't bully,https://x.com/yuuki26/status/1960423162077761824
+2025-08-27T06:14:53+09:00,"i think i like missionary position.
 sounds boring, but
 
 s*x is probably like ""ahh"" or ""ohh.""
 with a female friend, it's gross.
 but with someone i love, whose poop or blood i don't mind, it'd be fine.",https://x.com/yuuki26/status/1960450902906560518
-2025-08-27 07:07:03,"with that imagery, missionary feels like a hug and seems best.
+2025-08-27T07:07:03+09:00,"with that imagery, missionary feels like a hug and seems best.
 wait, but cowgirl is rotationally congruent",https://x.com/yuuki26/status/1960464030071406897
-2025-08-27 16:22:48,"slept at 8:00, woke up at 16:00",https://x.com/yuuki26/status/1960603892305035455
-2025-08-27 16:24:51,"bear 😊
+2025-08-27T16:22:48+09:00,"slept at 8:00, woke up at 16:00",https://x.com/yuuki26/status/1960603892305035455
+2025-08-27T16:24:51+09:00,"bear 😊
 🐻: huh",https://x.com/yuuki26/status/1960604408418292171
-2025-08-27 17:51:38,"Blessing Oreo every day¹
+2025-08-27T17:51:38+09:00,"Blessing Oreo every day¹
 
 ¹ the lyrics of the vocaloid song Blessing that i had remembered wrong",https://x.com/yuuki26/status/1960626247819497694
-2025-08-27 18:04:18,"ugh-kun is under the pillow today for some reason
+2025-08-27T18:04:18+09:00,"ugh-kun is under the pillow today for some reason
 🐻: ugh... https://x.com/yuuki26/status/1960629432537825582/photo/1",https://x.com/yuuki26/status/1960629432537825582
-2025-08-27 23:40:52,"my hobby is visiting haunted places. i can't make human friends, so i'd rather be with some rotting sisters.
+2025-08-27T23:40:52+09:00,"my hobby is visiting haunted places. i can't make human friends, so i'd rather be with some rotting sisters.
 a lover's face doesn't matter",https://x.com/yuuki26/status/1960714135554936962
-2025-08-28 17:46:56,"my hair is so dry and frizzy
+2025-08-28T17:46:56+09:00,"my hair is so dry and frizzy
 bought the treatment 🤔💭❔",https://x.com/yuuki26/status/1960987451050152338
-2025-08-28 20:50:39,"the dog's going for a walk so i'll join again today.
+2025-08-28T20:50:39+09:00,"the dog's going for a walk so i'll join again today.
 
 (he'll walk my parents; i follow 10 meters or 30 feet behind)",https://x.com/yuuki26/status/1961033685601337676
-2025-08-29 03:25:45,"for the rest of the year, i've decided to do nothing but make a webpage to explain what i want to do, i.e., a roadmap",https://x.com/yuuki26/status/1961133116350738555
-2025-08-29 03:34:12,"it's easy since i don't have to do anything but make a plan. it seems meaningless, but it's for tracking my progress",https://x.com/yuuki26/status/1961135241738743908
-2025-08-29 19:13:28,"too handsome lmfao
+2025-08-29T03:25:45+09:00,"for the rest of the year, i've decided to do nothing but make a webpage to explain what i want to do, i.e., a roadmap",https://x.com/yuuki26/status/1961133116350738555
+2025-08-29T03:34:12+09:00,"it's easy since i don't have to do anything but make a plan. it seems meaningless, but it's for tracking my progress",https://x.com/yuuki26/status/1961135241738743908
+2025-08-29T19:13:28+09:00,"too handsome lmfao
 so obvious i've got mud on my face haha 🤣
 (bb cream)
 #promotwt #moothunt https://x.com/yuuki26/status/1961371614475391036/photo/1",https://x.com/yuuki26/status/1961371614475391036
-2025-08-30 04:15:36,"Only Brushing? You're Sleeping With Stuff in Your Teeth.
+2025-08-30T04:15:36+09:00,"Only Brushing? You're Sleeping With Stuff in Your Teeth.
 #dentistry #yuukiyoutube
 
 https://youtu.be/FiIsCw-6WtY https://x.com/yuuki26/status/1961508046938800390/video/1",https://x.com/yuuki26/status/1961508046938800390
-2025-08-30 12:03:27,Only got 5 hours of sleep 😵‍💫,https://x.com/yuuki26/status/1961625786085249375
-2025-08-30 12:04:24,https://x.com/yuuki26/status/1961626026435645780/photo/1,https://x.com/yuuki26/status/1961626026435645780
-2025-08-30 12:21:27,"So close today, huh? 🐻🐶🐵",https://x.com/yuuki26/status/1961630318332375389
-2025-08-30 13:53:34,Do you know? Umami Cola. It's really bad https://x.com/yuuki26/status/1961653497302016065/photo/1,https://x.com/yuuki26/status/1961653497302016065
-2025-08-30 19:17:30,"Near the Silver Human Resources Center, located further ahead than Omagari Technical College https://x.com/yuuki26/status/1961735018117730678/photo/1",https://x.com/yuuki26/status/1961735018117730678
-2025-08-30 19:27:13,https://x.com/yuuki26/status/1961737464734978372/photo/1,https://x.com/yuuki26/status/1961737464734978372
-2025-08-30 22:23:14,"There are only a few slippers in the men's restroom at Omagari Gymnasium
+2025-08-30T12:03:27+09:00,Only got 5 hours of sleep 😵‍💫,https://x.com/yuuki26/status/1961625786085249375
+2025-08-30T12:04:24+09:00,https://x.com/yuuki26/status/1961626026435645780/photo/1,https://x.com/yuuki26/status/1961626026435645780
+2025-08-30T12:21:27+09:00,"So close today, huh? 🐻🐶🐵",https://x.com/yuuki26/status/1961630318332375389
+2025-08-30T13:53:34+09:00,Do you know? Umami Cola. It's really bad https://x.com/yuuki26/status/1961653497302016065/photo/1,https://x.com/yuuki26/status/1961653497302016065
+2025-08-30T19:17:30+09:00,"Near the Silver Human Resources Center, located further ahead than Omagari Technical College https://x.com/yuuki26/status/1961735018117730678/photo/1",https://x.com/yuuki26/status/1961735018117730678
+2025-08-30T19:27:13+09:00,https://x.com/yuuki26/status/1961737464734978372/photo/1,https://x.com/yuuki26/status/1961737464734978372
+2025-08-30T22:23:14+09:00,"There are only a few slippers in the men's restroom at Omagari Gymnasium
 
 So I grabbed my shoes and went inside",https://x.com/yuuki26/status/1961781759856750959
-2025-08-30 23:01:16,"Strawberry Shaved Ice
+2025-08-30T23:01:16+09:00,"Strawberry Shaved Ice
 
 Hokuto Ice Maker
 Near Senboku Taxi
 450m (7-minute walk) from Omagari Station https://x.com/yuuki26/status/1961791331489230935/photo/1",https://x.com/yuuki26/status/1961791331489230935
-2025-08-31 00:08:08,Departed (0:07),https://x.com/yuuki26/status/1961808158307103096
-2025-08-31 01:16:29,"My day and night cycle is reversed, so I never fall asleep",https://x.com/yuuki26/status/1961825360909058341
-2025-08-31 01:46:29,"B: Huh?
+2025-08-31T00:08:08+09:00,Departed (0:07),https://x.com/yuuki26/status/1961808158307103096
+2025-08-31T01:16:29+09:00,"My day and night cycle is reversed, so I never fall asleep",https://x.com/yuuki26/status/1961825360909058341
+2025-08-31T01:46:29+09:00,"B: Huh?
 C: Huh?
 D: For real?
 
 A: Ahh...
 
 This is ideal.",https://x.com/yuuki26/status/1961832911583207524
-2025-08-31 03:12:14,Got home safe. Back in bear's room. Cleansing right away,https://x.com/yuuki26/status/1961854487980593439
-2025-08-31 04:13:40,https://x.com/yuuki26/status/1961869950001295388/video/1,https://x.com/yuuki26/status/1961869950001295388
-2025-08-31 04:14:57,https://x.com/yuuki26/status/1961870271432040833/video/1,https://x.com/yuuki26/status/1961870271432040833
-2025-08-31 04:20:26,"""yell exchange"" (exchanging cheers)
+2025-08-31T03:12:14+09:00,Got home safe. Back in bear's room. Cleansing right away,https://x.com/yuuki26/status/1961854487980593439
+2025-08-31T04:13:40+09:00,https://x.com/yuuki26/status/1961869950001295388/video/1,https://x.com/yuuki26/status/1961869950001295388
+2025-08-31T04:14:57+09:00,https://x.com/yuuki26/status/1961870271432040833/video/1,https://x.com/yuuki26/status/1961870271432040833
+2025-08-31T04:20:26+09:00,"""yell exchange"" (exchanging cheers)
 #omagari https://x.com/yuuki26/status/1961871652251160954/video/1",https://x.com/yuuki26/status/1961871652251160954
-2025-08-31 04:45:17,"Aiming to take a photo of the moon at the fireworks venue.
+2025-08-31T04:45:17+09:00,"Aiming to take a photo of the moon at the fireworks venue.
 #omagari https://x.com/yuuki26/status/1961877907367657732/photo/1",https://x.com/yuuki26/status/1961877907367657732

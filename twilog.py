@@ -40,8 +40,9 @@ for path in sorted(glob.glob(str(root / f"{username}-*.csv"))):
             excluded += 1
             continue
 
-        # File by year and month; body verbatim but unescaped.
-        rows[(date[:4], date[5:7])].append([date, html.unescape(body), url])
+        # ISO 8601 with JST offset; body verbatim but unescaped.
+        iso_date = date.replace(" ", "T") + "+09:00"
+        rows[(date[:4], date[5:7])].append([iso_date, html.unescape(body), url])
         kept += 1
 
 # Write one CSV per month, oldest first.

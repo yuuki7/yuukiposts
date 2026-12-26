@@ -1,21 +1,21 @@
 date,text,url
-2024-02-01 15:36:23,"maxed out 3 dragons to counter mega latios.
+2024-02-01T15:36:23+09:00,"maxed out 3 dragons to counter mega latios.
 
 concl: manectric is better than arcanine. its hard to play against water (well duh)
 https://github.com/yuukiarchives/pokemon/compare/cc58107..c5b51fb https://twitter.com/yuuki26/status/1751977299988394134 https://twitter.com/yuuki26/status/1752943964267880567/photo/1",https://x.com/yuuki26/status/1752943964267880567
-2024-02-01 23:32:00,-6℃ (21℉),https://x.com/yuuki26/status/1753063656026214801
-2024-02-02 18:01:20,"i founded a $2000 investment fund on Jan 1 but haven't done anything yet.
+2024-02-01T23:32:00+09:00,-6℃ (21℉),https://x.com/yuuki26/status/1753063656026214801
+2024-02-02T18:01:20+09:00,"i founded a $2000 investment fund on Jan 1 but haven't done anything yet.
 (haven't even bought a dollar.)
 
 1 USD = 140.94 JPY (?) at New Year's.
 i thought it could get cheaper due to the earthquake, paradoxically, n waited n then it got expensive. https://twitter.com/yuuki26/status/1753342829701542284/photo/1",https://x.com/yuuki26/status/1753342829701542284
-2024-02-03 22:07:18,"Jan 16: bought a $1,200 fridge.
+2024-02-03T22:07:18+09:00,"Jan 16: bought a $1,200 fridge.
 mom funded $600.
 
 tdy i bought a $600 online grocery. https://twitter.com/yuuki26/status/1753767114815484001/photo/1",https://x.com/yuuki26/status/1753767114815484001
-2024-02-03 22:20:24,https://twitter.com/yuuki26/status/1753770411723288918/photo/1,https://x.com/yuuki26/status/1753770411723288918
-2024-02-03 22:20:27,https://twitter.com/yuuki26/status/1753770424624906683/photo/1,https://x.com/yuuki26/status/1753770424624906683
-2024-02-06 02:57:24,"reorganized my research from 2 yrs ago.
+2024-02-03T22:20:24+09:00,https://twitter.com/yuuki26/status/1753770411723288918/photo/1,https://x.com/yuuki26/status/1753770411723288918
+2024-02-03T22:20:27+09:00,https://twitter.com/yuuki26/status/1753770424624906683/photo/1,https://x.com/yuuki26/status/1753770424624906683
+2024-02-06T02:57:24+09:00,"reorganized my research from 2 yrs ago.
 https://github.com/yuuki15/24
 
 ① 5 * 2 + 1 - 1
@@ -25,72 +25,72 @@ https://github.com/yuuki15/24
 all of the above equals 10.
 but you'd see ① and ② similar, ③ quite different.
 i was working on formulating this difference.",https://x.com/yuuki26/status/1754564896862400541
-2024-02-06 03:09:42,"converts an expr by certain rules like
+2024-02-06T03:09:42+09:00,"converts an expr by certain rules like
 A * 1 * 1 ⟹ A + 1 - 1.
 i called the result the yuuki normal form (YNF).
 
 defines exprs the same iff they have the same YNF.
 i implemented this using Perl extended regexes.
 https://github.com/yuuki15/24/blob/1c5d42beb24144c3fdcccb39f032eb6842395b05/normalize.pl#L87 https://twitter.com/yuuki26/status/1754567992543965231/photo/1",https://x.com/yuuki26/status/1754567992543965231
-2024-02-06 03:18:45,"it is needed to eliminate duplicate solutions to the 24 puzzle.
+2024-02-06T03:18:45+09:00,"it is needed to eliminate duplicate solutions to the 24 puzzle.
 found that certain 19 rules can normalize an expr.
 
 however, it didn't work for exprs whose value is 0 (or the 0 puzzle).
 (due to an infinite loop.)",https://x.com/yuuki26/status/1754570272584478837
-2024-02-07 10:07:24,"the Ezpr data structure described in this blog may be the best approach.
+2024-02-07T10:07:24+09:00,"the Ezpr data structure described in this blog may be the best approach.
 https://blog.plover.com/math/24-puzzle-2.html
 
 other prior studies are organized in my repo.
 https://github.com/yuuki15/24#bibliography",https://x.com/yuuki26/status/1755035498387841476
-2024-02-07 12:43:51,"i think x should display the education of the poster. (joke)
+2024-02-07T12:43:51+09:00,"i think x should display the education of the poster. (joke)
 knowing ppls backgrounds may lead to bias.
 
 thats why i pinned my bio data.",https://x.com/yuuki26/status/1755074870650474661
-2024-02-07 13:56:13,"i want a carrd like service with no free text fields.
+2024-02-07T13:56:13+09:00,"i want a carrd like service with no free text fields.
 only key=value pairs.
 
 so we can extract x users who are using android etc.
 it could also be an international dating app.",https://x.com/yuuki26/status/1755093080284315734
-2024-02-07 15:33:11,"i've searched x for ""marugame fat"" before, while at Marugame Udon.
+2024-02-07T15:33:11+09:00,"i've searched x for ""marugame fat"" before, while at Marugame Udon.
 thought the menu rec'd by fat people would be good.
 
 then Mentai Kamatama (egg n spicy fish roe) + rice (?) came up, tried it n it was ok.",https://x.com/yuuki26/status/1755117486024913393
-2024-02-08 07:20:12,time to get up 😊,https://x.com/yuuki26/status/1755355807649042834
-2024-02-08 08:36:14,successfully learned Earth Power* time to evolve everyone https://twitter.com/yuuki26/status/1755374942395171106/photo/1,https://x.com/yuuki26/status/1755374942395171106
-2024-02-09 15:22:33,"@no_TL
+2024-02-08T07:20:12+09:00,time to get up 😊,https://x.com/yuuki26/status/1755355807649042834
+2024-02-08T08:36:14+09:00,successfully learned Earth Power* time to evolve everyone https://twitter.com/yuuki26/status/1755374942395171106/photo/1,https://x.com/yuuki26/status/1755374942395171106
+2024-02-09T15:22:33+09:00,"@no_TL
 #studytwt #studytech #techtwt https://twitter.com/yuuki26/status/1752268551526679028",https://x.com/yuuki26/status/1755839583223521537
-2024-02-09 16:23:36,"my self portrait.
+2024-02-09T16:23:36+09:00,"my self portrait.
 just finished drawing it.
 imagine this guy tweeting. https://twitter.com/yuuki26/status/1755854948762255721/photo/1",https://x.com/yuuki26/status/1755854948762255721
-2024-02-09 16:34:55,no different from me irl sry https://twitter.com/yuuki26/status/1755857794056470949/photo/1,https://x.com/yuuki26/status/1755857794056470949
-2024-02-11 09:50:26,"js saw the news abt Vision Pro.
+2024-02-09T16:34:55+09:00,no different from me irl sry https://twitter.com/yuuki26/status/1755857794056470949/photo/1,https://x.com/yuuki26/status/1755857794056470949
+2024-02-11T09:50:26+09:00,"js saw the news abt Vision Pro.
 RIP ppl who havent worn goggles 24/7 since age 0.
 
 i got my brain by staring at a computer screen 24/7 since 4.
 someone beyond me will come from among goggle natives.",https://x.com/yuuki26/status/1756480781751328808
-2024-02-12 17:02:35,"EF English Proficiency Index (2023)
+2024-02-12T17:02:35+09:00,"EF English Proficiency Index (2023)
 seems this has been criticized by some (possibly most) experts.
 just in case any of my oomfs believe this.
 
 seems there's no real ranking on earth either. https://twitter.com/yuuki26/status/1756951923331154017/photo/1",https://x.com/yuuki26/status/1756951923331154017
-2024-02-14 15:50:09,"@no_tl
+2024-02-14T15:50:09+09:00,"@no_tl
 i want to create a simple site like this.
 links, bio, and blog. https://twitter.com/yuuki26/status/1757658470193779164/photo/1",https://x.com/yuuki26/status/1757658470193779164
-2024-02-14 15:51:14,"@no_tl
+2024-02-14T15:51:14+09:00,"@no_tl
 my personal site
 • https://yuukikonno.com
 
 (repo) https://github.com/yuuki15/yuuki15.github.io",https://x.com/yuuki26/status/1757658740978069602
-2024-02-14 16:25:47,"tweeting for my Mint.
+2024-02-14T16:25:47+09:00,"tweeting for my Mint.
 https://min.togetter.com/yrnWYSS",https://x.com/yuuki26/status/1757667437406028248
-2024-02-14 16:31:37,"i cant use notion or medium.
+2024-02-14T16:31:37+09:00,"i cant use notion or medium.
 bc im picky about the html, byte by byte.
 bc my site is my home.",https://x.com/yuuki26/status/1757668904678130053
-2024-02-14 16:55:40,"@no_tl
+2024-02-14T16:55:40+09:00,"@no_tl
 if i were to write html by hand, i'd have to write this boilerplate every time.
 
 alternatively, i can use a static site generator (SSG). https://twitter.com/yuuki26/status/1757674959302979926/photo/1",https://x.com/yuuki26/status/1757674959302979926
-2024-02-14 17:47:25,"i have 2 branches in my repo:
+2024-02-14T17:47:25+09:00,"i have 2 branches in my repo:
 • gh-pages - for generated html
 • main - for source
 https://github.com/yuuki15/yuuki15.github.io
@@ -98,97 +98,97 @@ https://github.com/yuuki15/yuuki15.github.io
 i build the site locally using a SSG.
 the result is deployed to gh-pages (w/o SSG).
 so i can use any SSG.",https://x.com/yuuki26/status/1757687981610324350
-2024-02-14 20:55:57,"the best SSG today is Jekyll (2008), imo.
+2024-02-14T20:55:57+09:00,"the best SSG today is Jekyll (2008), imo.
 it can be used on github w/o terminal.
 (i use it locally, tho.)
 
 so the greatest number of ppl can benefit from my contribution.",https://x.com/yuuki26/status/1757735427186798687
-2024-02-14 21:04:41,"some say its outdated, however.
+2024-02-14T21:04:41+09:00,"some say its outdated, however.
 
 the competitors are Hugo (2013), Next.js (2016), Eleventy (2018), Astro (2021), etc.",https://x.com/yuuki26/status/1757737622729089250
-2024-02-14 21:47:13,"@no_tl
+2024-02-14T21:47:13+09:00,"@no_tl
 im picky about every single byte of html so i have to create my own Jekyll theme.
 named it ""Plain"".
 https://github.com/jekyll-theme-plain/jekyll-theme-plain",https://x.com/yuuki26/status/1757748327125565898
-2024-02-15 06:21:00,"i have the https://yuukikonno.com domain with Cloudflare Registrar.
+2024-02-15T06:21:00+09:00,"i have the https://yuukikonno.com domain with Cloudflare Registrar.
 paying $10 a year.
 
 (bought at Namecheap in 2020 and transferred immediately.)",https://x.com/yuuki26/status/1757877625689665845
-2024-02-15 20:43:35,chose dialga. dont need either but i want ttar candy,https://x.com/yuuki26/status/1758094702237122994
-2024-02-15 22:36:56,"@no_tl
+2024-02-15T20:43:35+09:00,chose dialga. dont need either but i want ttar candy,https://x.com/yuuki26/status/1758094702237122994
+2024-02-15T22:36:56+09:00,"@no_tl
 i've listed my domain for sale on Sedo for $10,000.
 https://sedo.com/search/details/?domain=yuukikonno.com
 
 i don't want to give it to anyone, but since i am Yuuki Konno, i feel i have to do so if someone really wants it.
 #yuukikonno #konnoyuuki #yuuki #swordartonline #sao #sao_anime #紺野木綿季 #ユウキ",https://x.com/yuuki26/status/1758123227145236705
-2024-02-16 00:58:01,"One of the most curious is, actually, whether a number is prime, and if not, what its prime factors are.",https://x.com/yuuki26/status/1758158732356161543
-2024-02-16 01:15:34,@MakeItAQuote,https://x.com/yuuki26/status/1758163148937531456
-2024-02-16 04:05:31,"hmmm.... chatgpt could be a second ""thinking place"" along with twitter.
+2024-02-16T00:58:01+09:00,"One of the most curious is, actually, whether a number is prime, and if not, what its prime factors are.",https://x.com/yuuki26/status/1758158732356161543
+2024-02-16T01:15:34+09:00,@MakeItAQuote,https://x.com/yuuki26/status/1758163148937531456
+2024-02-16T04:05:31+09:00,"hmmm.... chatgpt could be a second ""thinking place"" along with twitter.
 
 working on english writing there rn.
 they even reply to me.",https://x.com/yuuki26/status/1758205916502020345
-2024-02-16 04:25:22,"twitter is where u tweet every second, but gpt may be where u can post every millisec.",https://x.com/yuuki26/status/1758210914224898518
-2024-02-16 06:52:39,@no_tl https://twitter.com/MakeItAQuote/status/1758246651041591784 https://twitter.com/yuuki26/status/1758247977771286676/photo/1,https://x.com/yuuki26/status/1758247977771286676
-2024-02-18 06:56:33,"chatgpt conversation about creating my site.
+2024-02-16T04:25:22+09:00,"twitter is where u tweet every second, but gpt may be where u can post every millisec.",https://x.com/yuuki26/status/1758210914224898518
+2024-02-16T06:52:39+09:00,@no_tl https://twitter.com/MakeItAQuote/status/1758246651041591784 https://twitter.com/yuuki26/status/1758247977771286676/photo/1,https://x.com/yuuki26/status/1758247977771286676
+2024-02-18T06:56:33+09:00,"chatgpt conversation about creating my site.
 https://yuukiarchives.github.io/chatgpt/personal-website-html-only/
 
 i'm going to put a chatgpt conversation on all of my github repos.",https://x.com/yuuki26/status/1758973737402007906
-2024-02-18 07:45:15,"they suggested
+2024-02-18T07:45:15+09:00,"they suggested
 • Netlify
 • IPFS, Dat Protocol
 • Handshake, Unstoppable Domains
 • Hugo, Gatsby, Next.js
 • Joomla, Drupal, Ghost
 • Headless CMSs (Decap, Dato, Tina, Contentful, Strapi)",https://x.com/yuuki26/status/1758985993162756569
-2024-02-18 08:33:55,"use it as a place to write ur thoughts.
+2024-02-18T08:33:55+09:00,"use it as a place to write ur thoughts.
 while pretending to dialogue.
 don't care what gpt responds.
 
 we can write what we could never share with anyone before.
 it could be the next twitter.
 our iq could go up 50 again.",https://x.com/yuuki26/status/1758998240941273424
-2024-02-18 22:47:22,"an academic discipline in which we buy a can crusher or examine which pillow to use can be called ""life"" or ""lifeology"".
+2024-02-18T22:47:22+09:00,"an academic discipline in which we buy a can crusher or examine which pillow to use can be called ""life"" or ""lifeology"".
 
 its called ""qol improvement"" in everyday speech tho.",https://x.com/yuuki26/status/1759213015910486461
-2024-02-18 23:06:40,"euthenics, home economics (family and consumer sciences), or sciences of living are also the words, but ""life"" is the simplest.",https://x.com/yuuki26/status/1759217872457572379
-2024-02-18 23:38:41,"@no_tl
+2024-02-18T23:06:40+09:00,"euthenics, home economics (family and consumer sciences), or sciences of living are also the words, but ""life"" is the simplest.",https://x.com/yuuki26/status/1759217872457572379
+2024-02-18T23:38:41+09:00,"@no_tl
 lf friends
 #studytwt #studytech #techtwt #unschooling #antischooling
 
 https://yuukikonno.com https://twitter.com/yuuki26/status/1759225930306945460/photo/1",https://x.com/yuuki26/status/1759225930306945460
-2024-02-19 06:36:43,"i eat 1 month expired yogurt every morning.
+2024-02-19T06:36:43+09:00,"i eat 1 month expired yogurt every morning.
 
 if u let the yogurt lay on its side like this, u'll get whey.
 throw that away (i drink it) n its hard n good.
 (its safer to put yogurt in a bag to prevent it from leaking.) https://twitter.com/yuuki26/status/1759331134830207381/photo/1",https://x.com/yuuki26/status/1759331134830207381
-2024-02-19 08:56:42,"i eat this Alara Fruit & Nut Crunch Muesli every morning.
+2024-02-19T08:56:42+09:00,"i eat this Alara Fruit & Nut Crunch Muesli every morning.
 very bad, but it's for my health https://twitter.com/yuuki26/status/1759366361833251177/photo/1",https://x.com/yuuki26/status/1759366361833251177
-2024-02-19 11:21:49,"i hate yogurt. i love greek yogurt.
+2024-02-19T11:21:49+09:00,"i hate yogurt. i love greek yogurt.
 
 2019-11: found Premium Yuda Yogurt to be good. learned about greek yogurt
 2020-01: realized that apple can be eaten with its skin
 2020-03: learned about muesli n started eating it",https://x.com/yuuki26/status/1759402881382265270
-2024-02-20 01:21:17,"i bite a whole apple every morning.
+2024-02-20T01:21:17+09:00,"i bite a whole apple every morning.
 i can't eat fruit if i have to cut it.
 idk the benefits n risks.
 Don't eat the seeds, however.
 many speak of it without trying, but if u eat them u immediately p**p ur pants. https://twitter.com/yuuki26/status/1759614140476191172/photo/1",https://x.com/yuuki26/status/1759614140476191172
-2024-02-20 02:39:21,"refer to my ig for what i actually eat every day:
+2024-02-20T02:39:21+09:00,"refer to my ig for what i actually eat every day:
 https://www.instagram.com/yuuki321/ https://twitter.com/yuuki26/status/1759633785900179701/photo/1",https://x.com/yuuki26/status/1759633785900179701
-2024-02-20 04:49:49,"i go to the dentist every 3 months:
+2024-02-20T04:49:49+09:00,"i go to the dentist every 3 months:
 3/20, 6/20, 9/20, and 12/20.
 
 this is the most important and the only dental care we need, imo.",https://x.com/yuuki26/status/1759666618844454917
-2024-02-20 06:49:59,"ive been using this Panasonic EW-DJ54-W waterpik.
+2024-02-20T06:49:59+09:00,"ive been using this Panasonic EW-DJ54-W waterpik.
 (bought in 2021 for $120.)
 
 this is a washlet for ur mouth.
 i use it with dental floss. https://twitter.com/yuuki26/status/1759696857314271697/photo/1",https://x.com/yuuki26/status/1759696857314271697
-2024-02-20 08:06:51,"@no_tl
+2024-02-20T08:06:51+09:00,"@no_tl
 ive been using this Lion Dent EX Ultra Floss S. https://twitter.com/yuuki26/status/1759716204711936360/photo/1",https://x.com/yuuki26/status/1759716204711936360
-2024-02-20 08:42:58,"@no_tl
+2024-02-20T08:42:58+09:00,"@no_tl
 i been using this GC Prospec Tooth Brush Plus Compact U (Ultra Soft) https://twitter.com/yuuki26/status/1759725291109556288/photo/1",https://x.com/yuuki26/status/1759725291109556288
-2024-02-21 09:36:04,"@no_tl
+2024-02-21T09:36:04+09:00,"@no_tl
 2004: learned html n css
 2007: learned programming
 2015: created a WP theme (abandoned)
@@ -197,62 +197,62 @@ i been using this GC Prospec Tooth Brush Plus Compact U (Ultra Soft) https://twi
 • https://github.com/jekyll-theme-plain/jekyll-theme-plain
 2022: created a Blogger theme (abandoned)
 • https://github.com/plain-text-blogger-theme/plain-text-blogger-theme",https://x.com/yuuki26/status/1760101042912633236
-2024-02-21 10:37:47,"@no_tl
+2024-02-21T10:37:47+09:00,"@no_tl
 2017: started using floss n going to the dentist
 2021: started using a waterpik
 2022: started using a Prospec toothbrush",https://x.com/yuuki26/status/1760116575536099467
-2024-02-21 11:41:49,"i sleep with a sleep mask every day, with the curtains open.
+2024-02-21T11:41:49+09:00,"i sleep with a sleep mask every day, with the curtains open.
 (bought this $35 Tempur mask last month.)
 
 it helps me sleep deeply while preventing depression.
 
 Note: i have non-24-hour sleep-wake disorder. i usually never go out. https://twitter.com/yuuki26/status/1760132689749799378/photo/1",https://x.com/yuuki26/status/1760132689749799378
-2024-02-21 12:51:34,"i reco a sleep mask to everyone.
+2024-02-21T12:51:34+09:00,"i reco a sleep mask to everyone.
 but idk if its bad for wrinkles.
 
 somnologists reco people sleep with the curtains closed.
 (bc the sunrise disturbs ur sleep.)",https://x.com/yuuki26/status/1760150240815140898
-2024-02-21 15:27:51,"i bought this Serta Pedic 30th Anniversary Mattress in 2020 for $600 n it was the best purchase of my life.
+2024-02-21T15:27:51+09:00,"i bought this Serta Pedic 30th Anniversary Mattress in 2020 for $600 n it was the best purchase of my life.
 
 196 cm (77"") x 122 cm (48"") x 23 cm (9"")
 (small double or ""semi double"")
 medium firm https://twitter.com/yuuki26/status/1760189571873018222/photo/1",https://x.com/yuuki26/status/1760189571873018222
-2024-02-21 15:33:01,"@no_tl
+2024-02-21T15:33:01+09:00,"@no_tl
 2020: started using a Serta mattress n canopy bed frame
 2022: started using a sleep mask",https://x.com/yuuki26/status/1760190871885304029
-2024-02-21 16:04:21,"so i organized my research on ""life"".
+2024-02-21T16:04:21+09:00,"so i organized my research on ""life"".
 categorized food as ""food"", tho food is all about life.
 https://min.togetter.com/id/yuuki26",https://x.com/yuuki26/status/1760198758619595203
-2024-02-21 16:50:50,"@no_tl
+2024-02-21T16:50:50+09:00,"@no_tl
 2017: started using floss n going to the dentist
 2021: started using a waterpik n Prospec toothbrush",https://x.com/yuuki26/status/1760210455489032687
-2024-02-22 07:22:51,"i'm actually the CEO of ""yuuki"", a non-profit, unincorporated organization.
+2024-02-22T07:22:51+09:00,"i'm actually the CEO of ""yuuki"", a non-profit, unincorporated organization.
 so my site is also a corporate site.
 
 aiming to beat Google n Apple.
 i thought ""Aleph"" would be good, but i can't use any but my name bc of atelophobia (perfectionism).",https://x.com/yuuki26/status/1760429905433493557
-2024-02-22 08:15:54,"founded at 4 or so.
+2024-02-22T08:15:54+09:00,"founded at 4 or so.
 unincorporated to avoid operating costs.
 non-profit to avoid the corporate tax.",https://x.com/yuuki26/status/1760443258319122734
-2024-02-23 06:03:32,"seems the best password generator for mac is this built-in feature.
+2024-02-23T06:03:32+09:00,"seems the best password generator for mac is this built-in feature.
 System Preferences > Passwords > +
 
 it's a shame chrome's password manager doesn't have this. https://twitter.com/yuuki26/status/1760772332203938047/photo/1",https://x.com/yuuki26/status/1760772332203938047
-2024-02-24 11:09:57,"i just uploaded my site to Hyphanet (formerly Freenet):
+2024-02-24T11:09:57+09:00,"i just uploaded my site to Hyphanet (formerly Freenet):
 
 http://127.0.0.1:8888/freenet:USK@jqMPA5M21HwWJ~ubrttysaF05CuMZZxNZqKJA4-8LZM,9JqZs7GP2A8ku8v1qL5quPtRIZNHctEkl4BmUE96yMs,AQACAAE/yuuki/2/",https://x.com/yuuki26/status/1761211834684637428
-2024-02-24 11:43:16,"u can open this url in ur browser by running the following software:
+2024-02-24T11:43:16+09:00,"u can open this url in ur browser by running the following software:
 • Hyphanet (for computers) https://www.hyphanet.org/
 • Freenet Mobile (for Android) https://f-droid.org/packages/org.freenetproject.mobile/",https://x.com/yuuki26/status/1761220217542423027
-2024-02-24 16:34:25,"i realized in 2019 that no one can read what i wrote in japanese.
+2024-02-24T16:34:25+09:00,"i realized in 2019 that no one can read what i wrote in japanese.
 then i completely stopped using jpn.
 
 but i can't read or write english at all.
 DeepL (2020) made that possible.
 so here i am.",https://x.com/yuuki26/status/1761293487637447046
-2024-02-24 17:00:18,"so no, my parents are really japanese n i've never been outside of japan.
+2024-02-24T17:00:18+09:00,"so no, my parents are really japanese n i've never been outside of japan.
 some of u might believe i'm either japanese-american or a harvard student, tho.",https://x.com/yuuki26/status/1761300001815163240
-2024-02-25 13:16:37,"it's pure misfortune for humanity that Wolfram Alpha (2009) still isn't integrated into Google or pre-installed on 📱 (as a ""Calculator"").
+2024-02-25T13:16:37+09:00,"it's pure misfortune for humanity that Wolfram Alpha (2009) still isn't integrated into Google or pre-installed on 📱 (as a ""Calculator"").
 
 2 year olds open every app installed on their 📱.
 if Wolfram is there, they can figure out (a+b)²=a²+2ab+b² etc. at that age.",https://x.com/yuuki26/status/1761606096253338019

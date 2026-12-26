@@ -1,18 +1,18 @@
 date,text,url
-2023-11-02 13:39:23,"i moved my twitter card to linkedin.
+2023-11-02T13:39:23+09:00,"i moved my twitter card to linkedin.
 https://www.linkedin.com/in/yuukikonno/
 
 converted pdf to png with imagemagick:
 % convert -density 300 -background white -alpha remove Profile.pdf Profile.png https://twitter.com/yuuki26/status/1715152218272248112 https://twitter.com/yuuki26/status/1719937224094150812/photo/1",https://x.com/yuuki26/status/1719937224094150812
-2023-11-02 14:57:22,"won’t buy a new macbook pro, am afraid it’s a minor update with no face id or titanium body.",https://x.com/yuuki26/status/1719956847778537744
-2023-11-02 18:24:00,"I currently have 2 credit cards.
+2023-11-02T14:57:22+09:00,"won’t buy a new macbook pro, am afraid it’s a minor update with no face id or titanium body.",https://x.com/yuuki26/status/1719956847778537744
+2023-11-02T18:24:00+09:00,"I currently have 2 credit cards.
 - Amazon MasterCard
 - Rakuten Pink Card (Amex)
 i use the former as my main bc amazon is internationally recognized. the latter is only for rakuten. https://twitter.com/yuuki26/status/1720008850961756495/photo/1",https://x.com/yuuki26/status/1720008850961756495
-2023-11-04 06:31:30,"A quiz to find the area of the triangle, which only 55.4% of 6th graders in japan got right.
+2023-11-04T06:31:30+09:00,"A quiz to find the area of the triangle, which only 55.4% of 6th graders in japan got right.
 i did some research on this.
 https://president.jp/articles/-/54306 https://twitter.com/yuuki26/status/1720554320242807180/photo/1",https://x.com/yuuki26/status/1720554320242807180
-2023-11-04 07:42:14,"the area is 4*3/2 = 6.
+2023-11-04T07:42:14+09:00,"the area is 4*3/2 = 6.
 ppl seem confused by the hypotenuse drawn on the bottom.
 
 such integer sided right triangles are called pythagorean triangles.
@@ -21,29 +21,29 @@ since CH : CA = BC : BA
 or CH : 4 = 3 : 5,
 CH = 12/5.
 BH is found by the pythagorean theorem and so is HA. https://twitter.com/yuuki26/status/1720572119397110218/photo/1",https://x.com/yuuki26/status/1720572119397110218
-2023-11-04 08:03:26,"∠A = arccos(4/5) = arcsin(3/5) = 36.86989764…°
+2023-11-04T08:03:26+09:00,"∠A = arccos(4/5) = arcsin(3/5) = 36.86989764…°
 ∠B = 90° - ∠A = 53.13010235…°
 according to wolfram alpha.
 
 it’s obvious that these numbers are irrational by Niven’s theorem and transcendental by the Lindemann–Weierstrass theorem.",https://x.com/yuuki26/status/1720577452081299834
-2023-11-04 21:02:02,"i drink tap water every day.
+2023-11-04T21:02:02+09:00,"i drink tap water every day.
 used to hate it tho.
 to save money n for SDG.",https://x.com/yuuki26/status/1720773393941753863
-2023-11-04 21:45:18,"the water office, surprisingly, recos not drinking the first 10 liters of water in the morning.
+2023-11-04T21:45:18+09:00,"the water office, surprisingly, recos not drinking the first 10 liters of water in the morning.
 i’ve also noticed the very first water is bad.
 https://www.city.oshu.iwate.jp/suido/kurashi_suido/1/4394.html",https://x.com/yuuki26/status/1720784284397502790
-2023-11-04 23:16:07,"revised my paper on the shogi game against chatgpt
+2023-11-04T23:16:07+09:00,"revised my paper on the shogi game against chatgpt
 https://en.wikiversity.org/wiki/User:Yuuki_(Wikimedian)/Blog/ChatGPT_versus_yuuki https://twitter.com/yuuki26/status/1720807136299778118/photo/1",https://x.com/yuuki26/status/1720807136299778118
-2023-11-04 23:16:08,https://twitter.com/yuuki26/status/1720807141353935341/photo/1,https://x.com/yuuki26/status/1720807141353935341
-2023-11-05 05:42:52,"js found a thing called Piped.
+2023-11-04T23:16:08+09:00,https://twitter.com/yuuki26/status/1720807141353935341/photo/1,https://x.com/yuuki26/status/1720807141353935341
+2023-11-05T05:42:52+09:00,"js found a thing called Piped.
 https://piped.video/playlist?list=PLeGD69-sgIimXRiP_ZuoNTVv1QqOAhp3Y",https://x.com/yuuki26/status/1720904465388023970
-2023-11-06 01:19:36,"I'm currently using SBI Sumishin Net Bank as my main.
+2023-11-06T01:19:36+09:00,"I'm currently using SBI Sumishin Net Bank as my main.
 bc of 5 free transfers/mo.
 (rarely use it tho.)
 
 i also use Japan Post Bank.
 that's the only way to pay water bills in my town.",https://x.com/yuuki26/status/1721200600828743691
-2023-11-06 02:02:49,"i subscribe to:
+2023-11-06T02:02:49+09:00,"i subscribe to:
 • electricity $120
 • water $25
 • wastewater $12
@@ -52,51 +52,51 @@ that's the only way to pay water bills in my town.",https://x.com/yuuki26/status
 • SIM $6
 sum: $233 per month.
 (converted ¥100 to $1)",https://x.com/yuuki26/status/1721211479418978480
-2023-11-06 04:14:13,"Breaking: Othello (aka Reversi) is weakly solved.
+2023-11-06T04:14:13+09:00,"Breaking: Othello (aka Reversi) is weakly solved.
 it is a draw.
 (not yet peer reviewed.)
 it was said to be a draw.
 https://arxiv.org/abs/2310.19387",https://x.com/yuuki26/status/1721244546120507756
-2023-11-06 07:45:56,"i don't subscribe to gas.
+2023-11-06T07:45:56+09:00,"i don't subscribe to gas.
 i use this poor portable induction cooktop. https://twitter.com/yuuki26/status/1721297826267730341/photo/1",https://x.com/yuuki26/status/1721297826267730341
-2023-11-06 07:50:18,making curry today,https://x.com/yuuki26/status/1721298925422780735
-2023-11-06 07:58:31,i use a scale for everything n never use measuring cups or spoons. https://twitter.com/yuuki26/status/1721300991541203188/photo/1,https://x.com/yuuki26/status/1721300991541203188
-2023-11-06 08:48:30,"300g onion, 30g vegetable oil, 200g pork, 200g water
+2023-11-06T07:50:18+09:00,making curry today,https://x.com/yuuki26/status/1721298925422780735
+2023-11-06T07:58:31+09:00,i use a scale for everything n never use measuring cups or spoons. https://twitter.com/yuuki26/status/1721300991541203188/photo/1,https://x.com/yuuki26/status/1721300991541203188
+2023-11-06T08:48:30+09:00,"300g onion, 30g vegetable oil, 200g pork, 200g water
 sautéd then added water.
 idk why it has to be sautéd first. https://twitter.com/yuuki26/status/1721313571349405921/photo/1",https://x.com/yuuki26/status/1721313571349405921
-2023-11-06 09:23:42,"mango chutney paste, House ""the curry"" mild cubes
+2023-11-06T09:23:42+09:00,"mango chutney paste, House ""the curry"" mild cubes
 
 the paste should've been added with water.
 there was a bouillon paste packet in the box but i don't use it https://twitter.com/yuuki26/status/1721322428607979925/photo/1",https://x.com/yuuki26/status/1721322428607979925
-2023-11-06 09:34:25,"added 100g of water bc the water was low.
+2023-11-06T09:34:25+09:00,"added 100g of water bc the water was low.
 then i put in 3 cubes (out of 6).
 
 my strategy: minimum water first, add as needed later.",https://x.com/yuuki26/status/1721325125092401398
-2023-11-06 10:23:39,"bad. tasteless. (i don't have a plate.)
+2023-11-06T10:23:39+09:00,"bad. tasteless. (i don't have a plate.)
 mango may be too sweet for the mild roux. too much. https://twitter.com/yuuki26/status/1721337517830512712/photo/1",https://x.com/yuuki26/status/1721337517830512712
-2023-11-06 20:03:41,13:00 slept 20:00 woke up 7 in bed,https://x.com/yuuki26/status/1721483486261846308
-2023-11-07 02:39:18,"My paper showing that shogi is not a second player win.
+2023-11-06T20:03:41+09:00,13:00 slept 20:00 woke up 7 in bed,https://x.com/yuuki26/status/1721483486261846308
+2023-11-07T02:39:18+09:00,"My paper showing that shogi is not a second player win.
 no errors found yet, but it's possible that the assumptions are not true.
 https://en.wikiversity.org/wiki/User:Yuuki_(Wikimedian)/Blog/Shogi_is_a_first-player_win_or_draw_under_reasonable_assumptions https://twitter.com/yuuki26/status/1721583045503811696/photo/1",https://x.com/yuuki26/status/1721583045503811696
-2023-11-07 06:20:39,"i updated my pokemon list.
+2023-11-07T06:20:39+09:00,"i updated my pokemon list.
 Mega Garchomp will be out on Nov 11.
 https://www.pokebattler.com/profiles/1124360
 https://www.pokebattler.com/profiles/1124361
 
 (repo) https://gist.github.com/yuuki15/ed4e4a08eb56881fb20bdcd7c5bb5882 https://twitter.com/yuuki26/status/1721638751410278659/photo/1",https://x.com/yuuki26/status/1721638751410278659
-2023-11-07 09:51:07,"My calculator uses a thing called Peggy (formerly PEG.js) parser generator.
+2023-11-07T09:51:07+09:00,"My calculator uses a thing called Peggy (formerly PEG.js) parser generator.
 it can calculate 1+1.
 i want it to be able to handle polynomials like (a+b)^2 => a^2 + 2ab + b^2.
 https://calculator-online.github.io/
 
 (repo) https://github.com/yuuki15/calculator",https://x.com/yuuki26/status/1721691717030830143
-2023-11-07 10:17:05,"a peggy grammar i wrote 4 months ago.
+2023-11-07T10:17:05+09:00,"a peggy grammar i wrote 4 months ago.
 idk how to make it so that we can add an = at the end, like 1+1=
 https://github.com/yuuki15/calculator/blob/main/src/grammar.pegjs https://twitter.com/yuuki26/status/1721698251282186692/photo/1",https://x.com/yuuki26/status/1721698251282186692
-2023-11-08 00:23:46,"0:00 js woke up.
+2023-11-08T00:23:46+09:00,"0:00 js woke up.
 same breakfast every day.
 coffee, persimmon, muesli, yogurt https://twitter.com/yuuki26/status/1721911325817700517/photo/1",https://x.com/yuuki26/status/1721911325817700517
-2023-11-08 02:59:28,"• What are numbers?
+2023-11-08T02:59:28+09:00,"• What are numbers?
 i mean,
 • What is the nature of natural numbers?
 
@@ -104,7 +104,7 @@ Conclusion: it's hard.
 
 it's a fundamental question, but not an easy one to answer.
 it's better to pretend to know such ""obvious"" things and move on.",https://x.com/yuuki26/status/1721950508519145497
-2023-11-08 04:47:18,"Lego bricks can be used for visualizing numbers.
+2023-11-08T04:47:18+09:00,"Lego bricks can be used for visualizing numbers.
 
 parity arithmetic:
 even + even = even
@@ -115,8 +115,8 @@ sum of odd numbers:
 1 + 3 + 5 + … + (2n - 1) = n²
 
 it has limitations and it's hard to believe that lego is the nature of numbers. https://twitter.com/yuuki26/status/1721977647142682912/photo/1",https://x.com/yuuki26/status/1721977647142682912
-2023-11-08 04:47:19,cr: https://www.resolve.edu.au/algebra-odds-and-evens https://commons.wikimedia.org/wiki/File:Square_number_16_as_sum_of_gnomons.svg,https://x.com/yuuki26/status/1721977650019995712
-2023-11-08 05:21:44,"marbles, number lines, or areas of figures can be used as well.
+2023-11-08T04:47:19+09:00,cr: https://www.resolve.edu.au/algebra-odds-and-evens https://commons.wikimedia.org/wiki/File:Square_number_16_as_sum_of_gnomons.svg,https://x.com/yuuki26/status/1721977650019995712
+2023-11-08T05:21:44+09:00,"marbles, number lines, or areas of figures can be used as well.
 i suspect one aspect of these is the ""unary numeral system"".
 
 like
@@ -124,52 +124,52 @@ like
 = 111 + 1111
 = 1111111
 = 7.",https://x.com/yuuki26/status/1721986311282741673
-2023-11-08 05:54:03,"when we ask smtg like ""why does 1+1=2?"", it is said that we face the so-called
+2023-11-08T05:54:03+09:00,"when we ask smtg like ""why does 1+1=2?"", it is said that we face the so-called
 • Münchhausen trilemma.",https://x.com/yuuki26/status/1721994443820052947
-2023-11-08 06:20:21,"there's a definition of numbers called
+2023-11-08T06:20:21+09:00,"there's a definition of numbers called
 • Peano axioms.
 i haven't figured it out yet.",https://x.com/yuuki26/status/1722001063367078358
-2023-11-08 07:33:27,"just as atoms are made of elementary particles, it seems that numbers can be made from sets, functions (church encoding), or categories (or topoi).
+2023-11-08T07:33:27+09:00,"just as atoms are made of elementary particles, it seems that numbers can be made from sets, functions (church encoding), or categories (or topoi).
 
 as sets:
 0 = {}
 1 = {{}}
 2 = {{}, {{}}}
 3 = {{}, {{}}, {{}, {{}}}}",https://x.com/yuuki26/status/1722019461589352584
-2023-11-08 08:52:51,"sounds like there's a kinda programming language within math.
+2023-11-08T08:52:51+09:00,"sounds like there's a kinda programming language within math.
 numbers can be programmed/coded with it.
 
 there could also be implementations on a computer, such as Lean.",https://x.com/yuuki26/status/1722039439847760370
-2023-11-08 10:14:40,"philosophically, there can be 2 ways of thinking:
+2023-11-08T10:14:40+09:00,"philosophically, there can be 2 ways of thinking:
 • numbers are such code in reality
 • no, such code are just a miniature model of numbers
 
 i stand with the former,
 but on 2nd thought the latter may be more rational.",https://x.com/yuuki26/status/1722060031267393952
-2023-11-08 10:35:16,"note commutativity, distributivity etc can be proved by a method called induction (other than using lego).",https://x.com/yuuki26/status/1722065214978285908
-2023-11-08 12:55:47,"what's tricky is numbers go on forever.
+2023-11-08T10:35:16+09:00,"note commutativity, distributivity etc can be proved by a method called induction (other than using lego).",https://x.com/yuuki26/status/1722065214978285908
+2023-11-08T12:55:47+09:00,"what's tricky is numbers go on forever.
 1, 2, 3, 4, … is only the beginning.
 large numbers beyond graham's number are still ""natural numbers"".
 
 (ultrafinitists deny the existence of numbers that are too large.)",https://x.com/yuuki26/status/1722100576874352767
-2023-11-10 14:30:00,i forgot dominoes,https://x.com/yuuki26/status/1722849063929102792
-2023-11-11 07:38:31,"The largest number is a ""contradiction"".
+2023-11-10T14:30:00+09:00,i forgot dominoes,https://x.com/yuuki26/status/1722849063929102792
+2023-11-11T07:38:31+09:00,"The largest number is a ""contradiction"".
 let me explain this.
 
 u may be reminded of a googolplex or graham's number.
 the problem is: graham's number+1 is larger.
 
 they're still finite.",https://x.com/yuuki26/status/1723107896815206821
-2023-11-11 07:48:57,"im summarizing my tweets here rn
+2023-11-11T07:48:57+09:00,"im summarizing my tweets here rn
 https://min.togetter.com/kb628xT",https://x.com/yuuki26/status/1723110522265182675
-2023-11-11 08:13:31,"mathematicians consider infinity a number.
+2023-11-11T08:13:31+09:00,"mathematicians consider infinity a number.
 
 this is bc in the 19c, a man named Cantor found that there are ""multiple infinities"".
 i.e., infinity 1, infinity 2, infinity 3, ….
 
 just like 1, 2, 3, ….
 can also do arithmetic with ♾.",https://x.com/yuuki26/status/1723116707265318965
-2023-11-12 09:42:34,"let me explain from scratch.
+2023-11-12T09:42:34+09:00,"let me explain from scratch.
 
 Q: which is greater,
 • the number of all integers
@@ -177,10 +177,10 @@ Q: which is greater,
 
 both are infinite.
 there's many ways to think abt it.",https://x.com/yuuki26/status/1723501505217532387
-2023-11-12 09:44:10,"A) same bc they're infinite
+2023-11-12T09:44:10+09:00,"A) same bc they're infinite
 B) infinity can't be compared
 C) integers ofc bc evens are only half of them",https://x.com/yuuki26/status/1723501906041930126
-2023-11-12 13:53:58,"mathematically, the answer is A✔
+2023-11-12T13:53:58+09:00,"mathematically, the answer is A✔
 they're the same.
 (even tho evens are part of integers.)
 
@@ -193,34 +193,34 @@ this is bc one integer corresponds to one even.
 ︙
 n ↦ 2n
 ︙",https://x.com/yuuki26/status/1723564773680312513
-2023-11-12 21:16:42,"♾ is such a strange thing.
+2023-11-12T21:16:42+09:00,"♾ is such a strange thing.
 the whole and part can be the same size.¹
 cf.
 • Galileo's paradox.
 
 ¹ contrary to Euclid's 5th Common Notion (300 BC).
 although some say that some CNs are by, e.g., Theon of Alexandria (4c).",https://x.com/yuuki26/status/1723676190014062814
-2023-11-12 21:32:01,"have a look at this strange pic.
+2023-11-12T21:32:01+09:00,"have a look at this strange pic.
 there's 2 circles.
 a big one and a small one.
 
 however, both circles consist of the same number of dots.
 (there's a 1-1 correspondence.)
 https://blog.wolframalpha.com/2010/09/10/transfinite-cardinal-arithmetic-with-wolframalpha/ https://twitter.com/yuuki26/status/1723680041601524087/photo/1",https://x.com/yuuki26/status/1723680041601524087
-2023-11-12 21:40:16,"the idea that having the same number is the same as having a 1-1 correspondence is called
+2023-11-12T21:40:16+09:00,"the idea that having the same number is the same as having a 1-1 correspondence is called
 • Hume's principle.¹
 
 ¹ neither Hume nor Galileo thought it applied to ♾, tho (unlike Cantor).",https://x.com/yuuki26/status/1723682120357261636
-2023-11-12 23:15:52,"actually, the number of natural, integer, and rational numbers are all the same.
+2023-11-12T23:15:52+09:00,"actually, the number of natural, integer, and rational numbers are all the same.
 
 that infinite number is called ℵ₀ (aleph zero) or ℶ₀ (beth zero).
 
 Cantor (1874) proved that the number of reals is larger than that.¹
 that is called 𝔠 = 2^ℵ₀ = ℶ₁ (beth one).",https://x.com/yuuki26/status/1723706178960539973
-2023-11-12 23:17:26,"¹ already known to the Jains of India (400 BC), tho.
+2023-11-12T23:17:26+09:00,"¹ already known to the Jains of India (400 BC), tho.
 but they made mistakes such as the number of points on a line |ℝ| and a plane |ℝ²| are not equal. (both are 2^ℵ₀.)",https://x.com/yuuki26/status/1723706570910105704
-2023-11-15 11:12:06,"actually, there's infinitely many infinite numbers. https://twitter.com/yuuki26/status/1724611201718497782/photo/1",https://x.com/yuuki26/status/1724611201718497782
-2023-11-18 21:50:24,"infinities are written
+2023-11-15T11:12:06+09:00,"actually, there's infinitely many infinite numbers. https://twitter.com/yuuki26/status/1724611201718497782/photo/1",https://x.com/yuuki26/status/1724611201718497782
+2023-11-18T21:50:24+09:00,"infinities are written
 • ℵ₀, ℵ₁, ℵ₂, …, ℵ_ω, …
 in order from smallest to largest.
 
@@ -230,62 +230,62 @@ is not provable from the standard axioms of mathematics.¹
 
 the ℶ₁ = ℵ₁ conjecture is called the
 • continuum hypothesis (CH).",https://x.com/yuuki26/status/1725858995582476759
-2023-11-18 21:58:42,"¹ it is shown
+2023-11-18T21:58:42+09:00,"¹ it is shown
 • ℶ₁ ≠ ℵ₀ (Cantor)
 • ℶ₁ ≠ ℵ_ω etc. (König's theorem)
 tho.",https://x.com/yuuki26/status/1725861086489198823
-2023-11-20 02:37:09,"actually, large cardinals refer to large ♾ with specific properties.
+2023-11-20T02:37:09+09:00,"actually, large cardinals refer to large ♾ with specific properties.
 
 (the successor of an inaccessible cardinal is not inaccessible by definition.)",https://x.com/yuuki26/status/1726293547845058876
-2023-11-20 02:47:34,"so the Q is, what tf is the largest infinite number.
+2023-11-20T02:47:34+09:00,"so the Q is, what tf is the largest infinite number.
 n it's a ""contradiction"" (aka 0=1).
 as drawn in this pic.¹
 
 let me explain from scratch. https://twitter.com/yuuki26/status/1726296171487105522/photo/1",https://x.com/yuuki26/status/1726296171487105522
-2023-11-21 03:59:23,"by Gödel's second incompleteness theorem, the axioms ""finite numbers exist"" can't prove their own consistency.
+2023-11-21T03:59:23+09:00,"by Gödel's second incompleteness theorem, the axioms ""finite numbers exist"" can't prove their own consistency.
 • Fin ⊬ Con(Fin)
 
 now if we add ""ℵ₀ exists"", then we can prove the consistency of finite numbers.
 • Fin + Inf ⊢ Con(Fin)
 
 this shows Fin + Inf > Fin.",https://x.com/yuuki26/status/1726676629018079479
-2023-11-21 04:02:04,"let us write Fin + Inf as ZFC.
+2023-11-21T04:02:04+09:00,"let us write Fin + Inf as ZFC.
 
 similarly, if we add ""a large cardinal exists"", then we can prove the consistency of ZFC.
 • ZFC + LC ⊢ Con(ZFC)",https://x.com/yuuki26/status/1726677306075468082
-2023-11-21 04:04:38,"in the large picture,
+2023-11-21T04:04:38+09:00,"in the large picture,
 • the size of a number
 is proportional to
 • how many numbers it can prove to be consistent.
 
 the largest number proves the consistency of all numbers, including itself.
 by Gödel's theorem, it is a ""contradiction"".",https://x.com/yuuki26/status/1726677953428255082
-2023-11-21 06:20:22,"¹ this indicates ""direct implications or relative consistency implications"", tho.
+2023-11-21T06:20:22+09:00,"¹ this indicates ""direct implications or relative consistency implications"", tho.
 (e.g., huge < supercompact)
 
 in order of both size and strength:
 • inaccessible < measurable < huge < rank-into-rank < 0=1",https://x.com/yuuki26/status/1726712111555035433
-2023-11-21 16:27:36,"I've uploaded some of my videos etc to http://archive.org.
+2023-11-21T16:27:36+09:00,"I've uploaded some of my videos etc to http://archive.org.
 hope they will remain until a future where youtube is gone.
 https://archive.org/search?query=creator%3A%22yuuki+%E3%82%86%E3%81%86%E3%81%8D%28%E9%87%91%E9%87%8E%E8%A3%95%E5%B8%8C%29%22",https://x.com/yuuki26/status/1726864925681737856
-2023-11-21 23:13:30,"i decided to put my blog's source on Gist.
+2023-11-21T23:13:30+09:00,"i decided to put my blog's source on Gist.
 still under maintenance.
 https://gist.github.com/yuuki15/6f4dd4a6ce7f5b23cd06f86394d17269",https://x.com/yuuki26/status/1726967073526682011
-2023-11-23 00:32:52,"started using my jpn acc.
+2023-11-23T00:32:52+09:00,"started using my jpn acc.
 i quote n translate some tweets on this acc smtm.
 maybe once a month.
 @yuuki170
 https://x.com/i/user/1672629051419410435",https://x.com/yuuki26/status/1727349435384967623
-2023-11-23 01:18:18,"wanted an ai pfp but no different than me irl
+2023-11-23T01:18:18+09:00,"wanted an ai pfp but no different than me irl
 
 cr: https://www.pixiv.net/artworks/110547305 https://twitter.com/yuuki26/status/1727360867107504476/photo/1",https://x.com/yuuki26/status/1727360867107504476
-2023-11-23 03:31:23,"- what's the acc for?: lifestreaming
+2023-11-23T03:31:23+09:00,"- what's the acc for?: lifestreaming
 - mainly tweet: my thoughts
 - twitter stance: anything is OK
 - what kind of ppl do u want to connect with?: ppl who share my hobbies
 - free space:
 5th grade~ unschooler / lives alone in late grandma's house / receives $700 a month from parents",https://x.com/yuuki26/status/1727394360533434747
-2023-11-23 03:31:23,"my profile says 29age/male/NEET.
+2023-11-23T03:31:23+09:00,"my profile says 29age/male/NEET.
 
 my pinned says:
 lf friends
@@ -295,50 +295,50 @@ lf friends
 - tw id: @yuuki170
 - account age: 2023~
 - active hours: non-24-hour sleep-wake disorder https://twitter.com/yuuki170/status/1727315152121610747",https://x.com/yuuki26/status/1727394358184612205
-2023-11-23 03:31:24,"- hobbies: shogi/programming/math/english
+2023-11-23T03:31:24+09:00,"- hobbies: shogi/programming/math/english
 - stan of: nothing
 - fav game: pokemon go
 - comments:
 never drink or smoke / never get my driver's license / never fall in love or get married",https://x.com/yuuki26/status/1727394362538225807
-2023-11-23 04:06:41,"i used the hashtag ""want to connect with unschoolers"".
+2023-11-23T04:06:41+09:00,"i used the hashtag ""want to connect with unschoolers"".
 #不登校さんと繋がりたい
 
 no corresponding subtwt in english fsr.
 #unschoolers #unschooling #homeschoolers #homeschooling #schoolrefusal #schoolavoidance #schoolanxiety",https://x.com/yuuki26/status/1727403242135633931
-2023-11-23 06:17:06,"i tm'd frustration away the other day, but can't evolve it till Earth Power* comes back, so:
+2023-11-23T06:17:06+09:00,"i tm'd frustration away the other day, but can't evolve it till Earth Power* comes back, so:
 
 my happiness
 just about average
 my poke
 ⸻Kobayashi Issa https://twitter.com/yuuki26/status/1727436064875274716/photo/1",https://x.com/yuuki26/status/1727436064875274716
-2023-11-23 08:19:57,boutta go to bed with bear,https://x.com/yuuki26/status/1727466979072659670
-2023-11-23 22:45:49,8:30 slept 15:30 up,https://x.com/yuuki26/status/1727684881008791807
-2023-11-23 22:58:32,shopped for 7 hrs at home,https://x.com/yuuki26/status/1727688081669529689
-2023-11-25 00:25:22,breakfast affogato https://twitter.com/yuuki26/status/1728072323046027297/photo/1,https://x.com/yuuki26/status/1728072323046027297
-2023-11-25 02:33:29,"i aim to live without talking to anyone but my twitter mutuals.
+2023-11-23T08:19:57+09:00,boutta go to bed with bear,https://x.com/yuuki26/status/1727466979072659670
+2023-11-23T22:45:49+09:00,8:30 slept 15:30 up,https://x.com/yuuki26/status/1727684881008791807
+2023-11-23T22:58:32+09:00,shopped for 7 hrs at home,https://x.com/yuuki26/status/1727688081669529689
+2023-11-25T00:25:22+09:00,breakfast affogato https://twitter.com/yuuki26/status/1728072323046027297/photo/1,https://x.com/yuuki26/status/1728072323046027297
+2023-11-25T02:33:29+09:00,"i aim to live without talking to anyone but my twitter mutuals.
 
 this is to avoid this.
 https://xkcd.com/386/ https://twitter.com/yuuki26/status/1728104564782452751/photo/1",https://x.com/yuuki26/status/1728104564782452751
-2023-11-25 02:35:50,so i never comment on youtube or tiktok.,https://x.com/yuuki26/status/1728105155055194210
-2023-11-25 02:48:30,"i'm currently following the most intellectual people such as studytwt folks, harvard students, or mensa members.",https://x.com/yuuki26/status/1728108342868906224
-2023-11-25 03:02:34,"if you are not my mutual and really want to contact me, please dm or write to me at yuuki@yuukikonno.com if you are a single woman.",https://x.com/yuuki26/status/1728111884576907487
-2023-11-25 21:03:08,"js received my online grocery order.
+2023-11-25T02:35:50+09:00,so i never comment on youtube or tiktok.,https://x.com/yuuki26/status/1728105155055194210
+2023-11-25T02:48:30+09:00,"i'm currently following the most intellectual people such as studytwt folks, harvard students, or mensa members.",https://x.com/yuuki26/status/1728108342868906224
+2023-11-25T03:02:34+09:00,"if you are not my mutual and really want to contact me, please dm or write to me at yuuki@yuukikonno.com if you are a single woman.",https://x.com/yuuki26/status/1728111884576907487
+2023-11-25T21:03:08+09:00,"js received my online grocery order.
 pls keep track of what's in my house. https://twitter.com/yuuki26/status/1728383819169120624/photo/1",https://x.com/yuuki26/status/1728383819169120624
-2023-11-25 21:03:12,https://twitter.com/yuuki26/status/1728383832808964410/photo/1,https://x.com/yuuki26/status/1728383832808964410
-2023-11-25 21:03:15,https://twitter.com/yuuki26/status/1728383846348124287/photo/1,https://x.com/yuuki26/status/1728383846348124287
-2023-11-26 05:04:39,"mega evolvable pokemon i don't have a hundo.
+2023-11-25T21:03:12+09:00,https://twitter.com/yuuki26/status/1728383832808964410/photo/1,https://x.com/yuuki26/status/1728383832808964410
+2023-11-25T21:03:15+09:00,https://twitter.com/yuuki26/status/1728383846348124287/photo/1,https://x.com/yuuki26/status/1728383846348124287
+2023-11-26T05:04:39+09:00,"mega evolvable pokemon i don't have a hundo.
 i also don't have a Diancie. https://twitter.com/yuuki26/status/1728504995811615136/photo/1",https://x.com/yuuki26/status/1728504995811615136
-2023-11-26 18:39:41,"im reading the standard english style guide on the following page.
+2023-11-26T18:39:41+09:00,"im reading the standard english style guide on the following page.
 https://en.wikipedia.org/wiki/Wikipedia:Manual_of_Style",https://x.com/yuuki26/status/1728710104344641942
-2023-11-28 04:19:13,slept 9,https://x.com/yuuki26/status/1729218335248658888
-2023-11-30 11:53:45,"I created a Scratch account yuuki29.
+2023-11-28T04:19:13+09:00,slept 9,https://x.com/yuuki26/status/1729218335248658888
+2023-11-30T11:53:45+09:00,"I created a Scratch account yuuki29.
 I'm yuuki29 on Scratch.
 https://scratch.mit.edu/users/yuuki29/",https://x.com/yuuki26/status/1730057500471234625
-2023-11-30 12:25:01,"I created a Mental Addition game.
+2023-11-30T12:25:01+09:00,"I created a Mental Addition game.
 
 To answer the sum of 10 numbers that are flashed very fast.
 https://scratch.mit.edu/projects/930715752/",https://x.com/yuuki26/status/1730065369652425195
-2023-11-30 12:46:31,"lemme explain the source code.
+2023-11-30T12:46:31+09:00,"lemme explain the source code.
 the main flow is:
 1) counts down 3, 2, 1.
 2) displays 10 numbers.
@@ -347,12 +347,12 @@ the main flow is:
 i defined 2 functions (""blocks"").
 • say countdown
 • flash random numbers https://twitter.com/yuuki26/status/1730070776970461589/photo/1",https://x.com/yuuki26/status/1730070776970461589
-2023-11-30 13:04:20,"⬆️ countdown block.
+2023-11-30T13:04:20+09:00,"⬆️ countdown block.
 loops 3 times. decreases by 1. period.
 
 ⬇️ random number display block.
 accumulates the sum in the variable `correct answer`. https://twitter.com/yuuki26/status/1730075264309494247/photo/1",https://x.com/yuuki26/status/1730075264309494247
-2023-11-30 13:24:48,"finally, the actual message display block.
+2023-11-30T13:24:48+09:00,"finally, the actual message display block.
 (sry i actually defined 3 blocks.)
 
 • flash [message] for 0.5 seconds
